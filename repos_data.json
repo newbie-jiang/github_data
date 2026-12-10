@@ -219,7 +219,7 @@
         "stars": 0,
         "forks": 0,
         "language": "Python",
-        "pushed_at": "2026-12-08T23:56:29Z",
+        "pushed_at": "2026-12-09T10:23:04Z",
         "created_at": "2025-05-21T13:02:50Z"
       },
       {
@@ -1301,7 +1301,7 @@
         "name": "em4095",
         "description": "EM4095 full-featured driver library for general-purpose MCU and Linux.",
         "url": "https://github.com/libdriver/em4095",
-        "stars": 25,
+        "stars": 26,
         "forks": 4,
         "language": "C",
         "pushed_at": "2025-10-25T12:29:16Z",
@@ -2756,7 +2756,7 @@
         "name": "awesome-zephyr-rtos",
         "description": "🪁 A curated list of awesome projects and resources for the Zephyr RTOS project.",
         "url": "https://github.com/zephyrproject-rtos/awesome-zephyr-rtos",
-        "stars": 78,
+        "stars": 79,
         "forks": 19,
         "language": "未指定",
         "pushed_at": "2026-02-24T17:30:47Z",
@@ -2789,7 +2789,7 @@
         "stars": 3,
         "forks": 3,
         "language": "未指定",
-        "pushed_at": "2026-12-09T00:41:32Z",
+        "pushed_at": "2026-12-10T00:43:07Z",
         "created_at": "2021-03-17T11:29:48Z"
       },
       {
@@ -3289,7 +3289,7 @@
         "stars": 71,
         "forks": 106,
         "language": "C",
-        "pushed_at": "2026-12-08T20:27:34Z",
+        "pushed_at": "2026-12-09T12:47:23Z",
         "created_at": "2020-11-11T17:16:24Z"
       },
       {
@@ -3329,7 +3329,7 @@
         "stars": 20,
         "forks": 64,
         "language": "C",
-        "pushed_at": "2026-11-11T16:54:13Z",
+        "pushed_at": "2026-12-09T18:29:23Z",
         "created_at": "2020-05-08T17:30:49Z"
       },
       {
@@ -3359,7 +3359,7 @@
         "stars": 45,
         "forks": 160,
         "language": "C",
-        "pushed_at": "2026-12-08T20:27:07Z",
+        "pushed_at": "2026-12-09T12:25:03Z",
         "created_at": "2019-04-06T22:26:39Z"
       },
       {
@@ -4386,10 +4386,10 @@
         "name": "zephyr",
         "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
         "url": "https://github.com/zephyrproject-rtos/zephyr",
-        "stars": 17299,
-        "forks": 10671,
+        "stars": 17303,
+        "forks": 10675,
         "language": "C",
-        "pushed_at": "2026-12-09T10:08:00Z",
+        "pushed_at": "2026-12-09T21:27:46Z",
         "created_at": "2016-05-26T17:54:19Z"
       },
       {
@@ -4429,7 +4429,7 @@
         "stars": 23,
         "forks": 26,
         "language": "C",
-        "pushed_at": "2026-12-09T09:05:36Z",
+        "pushed_at": "2026-12-09T19:25:51Z",
         "created_at": "2017-04-26T03:08:46Z"
       },
       {
@@ -4824,7 +4824,7 @@
         "stars": 3,
         "forks": 2,
         "language": "未指定",
-        "pushed_at": "2026-12-02T08:41:08Z",
+        "pushed_at": "2026-12-09T12:14:07Z",
         "created_at": "2021-09-06T07:13:50Z"
       },
       {
@@ -5081,7 +5081,7 @@
         "name": "cmsis-device-f1",
         "description": "Provides the STM32Cube MCU Component \"cmsis_device_f1\" of the STM32F1 series.",
         "url": "https://github.com/STMicroelectronics/cmsis-device-f1",
-        "stars": 89,
+        "stars": 90,
         "forks": 13,
         "language": "C",
         "pushed_at": "2025-03-21T11:22:04Z",
@@ -5321,7 +5321,7 @@
         "name": "cmsis-dsp",
         "description": "（无简介）",
         "url": "https://github.com/STMicroelectronics/cmsis-dsp",
-        "stars": 1,
+        "stars": 2,
         "forks": 0,
         "language": "C",
         "pushed_at": "2026-12-01T09:23:21Z",
@@ -6321,7 +6321,7 @@
         "name": "libcamera",
         "description": "ST BrightSense cameras support for Raspberry Pi libcamera.",
         "url": "https://github.com/STMicroelectronics/libcamera",
-        "stars": 4,
+        "stars": 5,
         "forks": 0,
         "language": "C++",
         "pushed_at": "2026-11-23T10:22:37Z",
@@ -7362,9 +7362,9 @@
         "description": "STMicroelectronics customized version of OpenOCD supporting STM32 MCUs and MPUs",
         "url": "https://github.com/STMicroelectronics/OpenOCD",
         "stars": 213,
-        "forks": 61,
+        "forks": 62,
         "language": "C",
-        "pushed_at": "2026-09-01T13:37:57Z",
+        "pushed_at": "2026-12-09T16:08:42Z",
         "created_at": "2019-12-05T16:07:09Z"
       },
       {
@@ -8732,7 +8732,7 @@
         "description": "（无简介）",
         "url": "https://github.com/STMicroelectronics/stm32-mw-stcryptolib",
         "stars": 3,
-        "forks": 0,
+        "forks": 1,
         "language": "C",
         "pushed_at": "2026-10-30T14:57:30Z",
         "created_at": "2026-06-10T13:41:15Z"
@@ -8794,7 +8794,7 @@
         "stars": 54,
         "forks": 26,
         "language": "C",
-        "pushed_at": "2026-11-19T09:33:50Z",
+        "pushed_at": "2026-12-09T12:36:25Z",
         "created_at": "2020-07-16T10:42:03Z"
       },
       {
@@ -9901,7 +9901,7 @@
         "name": "STM32CubeF1",
         "description": "STM32Cube MCU Full Package for the STM32F1 series - (HAL + LL Drivers, CMSIS Core, CMSIS Device, MW libraries plus a set of Projects running on all boards provided by ST (Nucleo, Evaluation and Discovery Kits))",
         "url": "https://github.com/STMicroelectronics/STM32CubeF1",
-        "stars": 763,
+        "stars": 764,
         "forks": 207,
         "language": "HTML",
         "pushed_at": "2026-12-04T13:52:26Z",
@@ -10002,7 +10002,7 @@
         "description": "The STM32Cube MCU Package for STM32H7P series is a set of embedded software components including drivers, libraries and examples designed to help developers create applications for STM32H7P microcontrollers.",
         "url": "https://github.com/STMicroelectronics/STM32CubeH7P",
         "stars": 0,
-        "forks": 0,
+        "forks": 1,
         "language": "HTML",
         "pushed_at": "2026-10-30T17:24:28Z",
         "created_at": "2026-10-16T13:54:19Z"
@@ -10151,7 +10151,7 @@
         "name": "STM32CubeWB",
         "description": "Full Firmware Package for the STM32WB series: HAL+LL drivers, CMSIS, BSP, MW, plus a set of Projects (examples and demos) running on all boards provided by ST (Nucleo, Evaluation and Discovery Kits).",
         "url": "https://github.com/STMicroelectronics/STM32CubeWB",
-        "stars": 288,
+        "stars": 289,
         "forks": 158,
         "language": "C",
         "pushed_at": "2026-11-20T16:34:33Z",
@@ -10784,7 +10784,7 @@
         "stars": 161,
         "forks": 70,
         "language": "C",
-        "pushed_at": "2026-11-26T12:51:32Z",
+        "pushed_at": "2026-12-09T14:43:34Z",
         "created_at": "2020-01-29T13:20:11Z"
       },
       {
@@ -12004,7 +12004,7 @@
         "stars": 75,
         "forks": 87,
         "language": "C",
-        "pushed_at": "2026-11-27T10:16:11Z",
+        "pushed_at": "2026-12-09T14:16:49Z",
         "created_at": "2019-01-30T08:30:48Z"
       },
       {
@@ -12686,10 +12686,10 @@
         "name": "arduino-esp32",
         "description": "Arduino core for the ESP32 family of SoCs",
         "url": "https://github.com/espressif/arduino-esp32",
-        "stars": 17917,
-        "forks": 7969,
+        "stars": 17939,
+        "forks": 7976,
         "language": "C++",
-        "pushed_at": "2026-12-09T08:11:52Z",
+        "pushed_at": "2026-12-10T00:52:07Z",
         "created_at": "2016-10-06T06:04:20Z"
       },
       {
@@ -12757,7 +12757,7 @@
         "description": "Unofficial mirror of sourceware binutils-gdb repository. Updated daily.",
         "url": "https://github.com/espressif/binutils-gdb",
         "stars": 20,
-        "forks": 11,
+        "forks": 12,
         "language": "C",
         "pushed_at": "2026-11-19T08:16:00Z",
         "created_at": "2018-07-09T05:46:27Z"
@@ -12879,7 +12879,7 @@
         "stars": 43,
         "forks": 35,
         "language": "C++",
-        "pushed_at": "2026-12-09T07:33:11Z",
+        "pushed_at": "2026-12-10T00:36:09Z",
         "created_at": "2021-06-14T20:22:14Z"
       },
       {
@@ -12926,7 +12926,7 @@
         "name": "developer-portal",
         "description": "Developer Portal",
         "url": "https://github.com/espressif/developer-portal",
-        "stars": 32,
+        "stars": 33,
         "forks": 79,
         "language": "HTML",
         "pushed_at": "2026-12-08T10:50:02Z",
@@ -12989,7 +12989,7 @@
         "stars": 2353,
         "forks": 886,
         "language": "C",
-        "pushed_at": "2026-12-09T05:03:05Z",
+        "pushed_at": "2026-12-09T14:01:41Z",
         "created_at": "2018-04-02T07:03:49Z"
       },
       {
@@ -12999,7 +12999,7 @@
         "stars": 138,
         "forks": 64,
         "language": "C",
-        "pushed_at": "2026-12-07T10:08:08Z",
+        "pushed_at": "2026-12-10T00:15:07Z",
         "created_at": "2018-04-02T07:04:20Z"
       },
       {
@@ -13086,8 +13086,8 @@
         "name": "esp-at",
         "description": "AT application for ESP32/ESP32-C2/ESP32-C3/ESP32-C6/ESP8266",
         "url": "https://github.com/espressif/esp-at",
-        "stars": 1333,
-        "forks": 1304,
+        "stars": 1335,
+        "forks": 1303,
         "language": "C",
         "pushed_at": "2026-12-09T09:00:00Z",
         "created_at": "2017-01-11T15:36:52Z"
@@ -13189,7 +13189,7 @@
         "stars": 28,
         "forks": 11,
         "language": "Python",
-        "pushed_at": "2026-12-08T23:51:04Z",
+        "pushed_at": "2026-12-09T23:51:08Z",
         "created_at": "2026-05-06T02:02:51Z"
       },
       {
@@ -13279,7 +13279,7 @@
         "stars": 20,
         "forks": 6,
         "language": "Shell",
-        "pushed_at": "2026-12-08T19:19:22Z",
+        "pushed_at": "2026-12-09T19:03:32Z",
         "created_at": "2026-08-20T09:37:28Z"
       },
       {
@@ -13296,8 +13296,8 @@
         "name": "esp-claw",
         "description": "ESP-Claw, a \"Chat Coding\" AI agent framework for IoT devices",
         "url": "https://github.com/espressif/esp-claw",
-        "stars": 2448,
-        "forks": 538,
+        "stars": 2449,
+        "forks": 537,
         "language": "C",
         "pushed_at": "2026-11-12T08:50:27Z",
         "created_at": "2026-04-17T06:40:46Z"
@@ -13356,7 +13356,7 @@
         "name": "esp-csi",
         "description": "Applications based on Wi-Fi CSI (Channel state information), such as indoor positioning, human detection",
         "url": "https://github.com/espressif/esp-csi",
-        "stars": 1782,
+        "stars": 1781,
         "forks": 282,
         "language": "Shell",
         "pushed_at": "2026-04-22T08:07:36Z",
@@ -13417,7 +13417,7 @@
         "description": "Espressif deep-learning library for AIoT applications",
         "url": "https://github.com/espressif/esp-dl",
         "stars": 1250,
-        "forks": 237,
+        "forks": 238,
         "language": "C++",
         "pushed_at": "2026-12-09T10:05:49Z",
         "created_at": "2018-11-16T04:01:02Z"
@@ -13446,7 +13446,7 @@
         "name": "esp-drone",
         "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
         "url": "https://github.com/espressif/esp-drone",
-        "stars": 2355,
+        "stars": 2358,
         "forks": 546,
         "language": "C",
         "pushed_at": "2026-10-26T04:02:16Z",
@@ -13466,7 +13466,7 @@
         "name": "esp-emulator",
         "description": "Emulator for ESP32 Series SoCs",
         "url": "https://github.com/espressif/esp-emulator",
-        "stars": 610,
+        "stars": 611,
         "forks": 49,
         "language": "C",
         "pushed_at": "2026-12-07T16:06:52Z",
@@ -13476,7 +13476,7 @@
         "name": "esp-eth-drivers",
         "description": "Collection of additional Ethernet drivers for ESP-IDF",
         "url": "https://github.com/espressif/esp-eth-drivers",
-        "stars": 70,
+        "stars": 71,
         "forks": 41,
         "language": "C",
         "pushed_at": "2026-12-03T06:44:54Z",
@@ -13519,7 +13519,7 @@
         "stars": 18,
         "forks": 18,
         "language": "C",
-        "pushed_at": "2026-12-08T09:35:11Z",
+        "pushed_at": "2026-12-09T16:08:09Z",
         "created_at": "2025-03-05T06:33:28Z"
       },
       {
@@ -13669,7 +13669,7 @@
         "stars": 21,
         "forks": 12,
         "language": "C",
-        "pushed_at": "2026-12-09T08:50:39Z",
+        "pushed_at": "2026-12-09T11:55:37Z",
         "created_at": "2026-09-02T00:54:28Z"
       },
       {
@@ -13679,17 +13679,17 @@
         "stars": 202,
         "forks": 79,
         "language": "C",
-        "pushed_at": "2026-12-09T09:28:31Z",
+        "pushed_at": "2026-12-09T11:27:38Z",
         "created_at": "2024-11-04T07:38:53Z"
       },
       {
         "name": "esp-idf",
         "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
         "url": "https://github.com/espressif/esp-idf",
-        "stars": 19715,
+        "stars": 19720,
         "forks": 8654,
         "language": "C",
-        "pushed_at": "2026-12-09T02:43:06Z",
+        "pushed_at": "2026-12-09T21:01:22Z",
         "created_at": "2016-08-17T10:40:35Z"
       },
       {
@@ -13839,7 +13839,7 @@
         "stars": 11,
         "forks": 2,
         "language": "HTML",
-        "pushed_at": "2026-12-09T00:52:06Z",
+        "pushed_at": "2026-12-10T01:01:53Z",
         "created_at": "2025-07-15T09:23:44Z"
       },
       {
@@ -13936,7 +13936,7 @@
         "name": "esp-launchpad",
         "description": "Configurable Browser-based Image Flasher",
         "url": "https://github.com/espressif/esp-launchpad",
-        "stars": 101,
+        "stars": 102,
         "forks": 60,
         "language": "TypeScript",
         "pushed_at": "2026-12-02T12:09:37Z",
@@ -14046,7 +14046,7 @@
         "name": "esp-minihub",
         "description": "（无简介）",
         "url": "https://github.com/espressif/esp-minihub",
-        "stars": 24,
+        "stars": 25,
         "forks": 1,
         "language": "C",
         "pushed_at": "2026-12-05T05:09:25Z",
@@ -14056,7 +14056,7 @@
         "name": "esp-modbus",
         "description": "ESP-Modbus - the officially suppported library for Modbus protocol (serial RS485 + TCP over WiFi or Ethernet).",
         "url": "https://github.com/espressif/esp-modbus",
-        "stars": 203,
+        "stars": 204,
         "forks": 101,
         "language": "C",
         "pushed_at": "2026-12-03T15:42:37Z",
@@ -14089,7 +14089,7 @@
         "stars": 109,
         "forks": 81,
         "language": "C",
-        "pushed_at": "2026-12-09T04:57:34Z",
+        "pushed_at": "2026-12-09T11:09:29Z",
         "created_at": "2019-03-14T06:09:28Z"
       },
       {
@@ -14129,7 +14129,7 @@
         "stars": 11,
         "forks": 0,
         "language": "未指定",
-        "pushed_at": "2026-12-09T02:04:02Z",
+        "pushed_at": "2026-12-10T00:05:17Z",
         "created_at": "2024-07-24T10:17:34Z"
       },
       {
@@ -14159,7 +14159,7 @@
         "stars": 6,
         "forks": 3,
         "language": "C",
-        "pushed_at": "2026-11-26T14:00:16Z",
+        "pushed_at": "2026-12-09T14:10:24Z",
         "created_at": "2026-07-01T06:04:31Z"
       },
       {
@@ -14219,7 +14219,7 @@
         "stars": 312,
         "forks": 229,
         "language": "C",
-        "pushed_at": "2026-12-08T07:56:04Z",
+        "pushed_at": "2026-12-09T18:29:58Z",
         "created_at": "2021-10-04T08:47:54Z"
       },
       {
@@ -14269,7 +14269,7 @@
         "stars": 656,
         "forks": 226,
         "language": "C",
-        "pushed_at": "2026-12-08T17:19:27Z",
+        "pushed_at": "2026-12-09T21:17:07Z",
         "created_at": "2020-01-30T09:18:17Z"
       },
       {
@@ -14477,7 +14477,7 @@
         "description": "Library for flashing Espressif SoCs from other MCUs.",
         "url": "https://github.com/espressif/esp-serial-flasher",
         "stars": 575,
-        "forks": 157,
+        "forks": 156,
         "language": "C",
         "pushed_at": "2026-12-03T10:14:53Z",
         "created_at": "2020-01-29T09:40:36Z"
@@ -14509,7 +14509,7 @@
         "stars": 4,
         "forks": 16,
         "language": "C",
-        "pushed_at": "2026-12-08T21:05:53Z",
+        "pushed_at": "2026-12-09T16:00:49Z",
         "created_at": "2025-03-14T09:57:58Z"
       },
       {
@@ -14606,8 +14606,8 @@
         "name": "esp-trace-viewer",
         "description": "Browser-based trace viewer for ESP-IDF and Zephyr",
         "url": "https://github.com/espressif/esp-trace-viewer",
-        "stars": 7,
-        "forks": 0,
+        "stars": 8,
+        "forks": 1,
         "language": "TypeScript",
         "pushed_at": "2026-12-09T05:24:37Z",
         "created_at": "2026-09-15T14:57:48Z"
@@ -14636,7 +14636,7 @@
         "name": "esp-usb-bridge",
         "description": "USB to UART&JTAG bridge, implemented on ESP32-S2 or ESP32-S3",
         "url": "https://github.com/espressif/esp-usb-bridge",
-        "stars": 420,
+        "stars": 421,
         "forks": 63,
         "language": "C",
         "pushed_at": "2026-11-09T09:18:36Z",
@@ -14717,7 +14717,7 @@
         "description": "（无简介）",
         "url": "https://github.com/espressif/esp-webrtc-solution",
         "stars": 428,
-        "forks": 87,
+        "forks": 88,
         "language": "C",
         "pushed_at": "2026-11-03T08:19:58Z",
         "created_at": "2025-01-22T02:24:37Z"
@@ -14839,7 +14839,7 @@
         "stars": 4,
         "forks": 1,
         "language": "C",
-        "pushed_at": "2026-12-08T16:23:58Z",
+        "pushed_at": "2026-12-09T20:29:25Z",
         "created_at": "2026-09-08T12:51:13Z"
       },
       {
@@ -14899,7 +14899,7 @@
         "stars": 210,
         "forks": 234,
         "language": "Shell",
-        "pushed_at": "2026-12-09T08:44:04Z",
+        "pushed_at": "2026-12-09T20:53:29Z",
         "created_at": "2019-03-12T11:01:28Z"
       },
       {
@@ -15066,7 +15066,7 @@
         "name": "esp32e22-fw",
         "description": "Unified firmware for ESP32-E22",
         "url": "https://github.com/espressif/esp32e22-fw",
-        "stars": 7,
+        "stars": 8,
         "forks": 3,
         "language": "Shell",
         "pushed_at": "2026-06-12T10:15:56Z",
@@ -15206,7 +15206,7 @@
         "name": "ESP8266_RTOS_SDK",
         "description": "Latest ESP8266 SDK based on FreeRTOS, esp-idf style.",
         "url": "https://github.com/espressif/ESP8266_RTOS_SDK",
-        "stars": 3586,
+        "stars": 3585,
         "forks": 1623,
         "language": "C",
         "pushed_at": "2026-07-08T09:36:07Z",
@@ -15216,10 +15216,10 @@
         "name": "esptool",
         "description": "Serial utility for flashing, provisioning, and interacting with Espressif SoCs",
         "url": "https://github.com/espressif/esptool",
-        "stars": 6589,
-        "forks": 1514,
+        "stars": 6590,
+        "forks": 1513,
         "language": "Python",
-        "pushed_at": "2026-12-04T06:49:49Z",
+        "pushed_at": "2026-12-09T13:15:09Z",
         "created_at": "2014-09-06T14:50:29Z"
       },
       {
@@ -15316,7 +15316,7 @@
         "name": "gh-esp-test-template",
         "description": "ESP Project Testing Template (CI Project Template/Demo)",
         "url": "https://github.com/espressif/gh-esp-test-template",
-        "stars": 21,
+        "stars": 22,
         "forks": 12,
         "language": "C",
         "pushed_at": "2026-03-30T07:25:08Z",
@@ -15369,7 +15369,7 @@
         "stars": 1,
         "forks": 2,
         "language": "Ruby",
-        "pushed_at": "2026-12-02T13:17:29Z",
+        "pushed_at": "2026-12-09T14:32:26Z",
         "created_at": "2025-09-19T12:28:05Z"
       },
       {
@@ -15469,7 +15469,7 @@
         "stars": 266,
         "forks": 160,
         "language": "C",
-        "pushed_at": "2026-12-08T16:43:18Z",
+        "pushed_at": "2026-12-09T12:21:28Z",
         "created_at": "2021-11-16T17:59:26Z"
       },
       {
@@ -15509,14 +15509,14 @@
         "stars": 121,
         "forks": 34,
         "language": "Rust",
-        "pushed_at": "2026-12-08T12:03:59Z",
+        "pushed_at": "2026-12-09T15:03:42Z",
         "created_at": "2024-06-21T06:34:52Z"
       },
       {
         "name": "idf-installer",
         "description": "ESP IDF Windows Installer",
         "url": "https://github.com/espressif/idf-installer",
-        "stars": 124,
+        "stars": 123,
         "forks": 24,
         "language": "Inno Setup",
         "pushed_at": "2026-11-27T10:23:29Z",
@@ -15657,7 +15657,7 @@
         "description": "KiCad libraries for Espressif SoCs, modules, and DevKits.",
         "url": "https://github.com/espressif/kicad-libraries",
         "stars": 1457,
-        "forks": 185,
+        "forks": 186,
         "language": "Python",
         "pushed_at": "2026-11-16T16:43:21Z",
         "created_at": "2021-06-07T09:32:10Z"
@@ -15699,7 +15699,7 @@
         "stars": 291,
         "forks": 33,
         "language": "LLVM",
-        "pushed_at": "2026-12-09T09:59:19Z",
+        "pushed_at": "2026-12-10T01:00:12Z",
         "created_at": "2020-01-15T09:55:46Z"
       },
       {
@@ -15827,7 +15827,7 @@
         "description": "OpenOCD branch with ESP32 JTAG support",
         "url": "https://github.com/espressif/openocd-esp32",
         "stars": 480,
-        "forks": 157,
+        "forks": 158,
         "language": "C",
         "pushed_at": "2026-12-07T20:53:13Z",
         "created_at": "2016-08-25T08:55:48Z"
@@ -15859,7 +15859,7 @@
         "stars": 37,
         "forks": 13,
         "language": "C++",
-        "pushed_at": "2026-12-08T23:19:07Z",
+        "pushed_at": "2026-12-09T22:02:08Z",
         "created_at": "2021-03-01T07:44:10Z"
       },
       {
@@ -15907,7 +15907,7 @@
         "description": "Fork of QEMU with Espressif patches. See Wiki for details.",
         "url": "https://github.com/espressif/qemu",
         "stars": 373,
-        "forks": 159,
+        "forks": 158,
         "language": "C",
         "pushed_at": "2026-11-20T14:21:07Z",
         "created_at": "2019-10-10T11:19:35Z"
@@ -16139,7 +16139,7 @@
         "stars": 132,
         "forks": 294,
         "language": "Shell",
-        "pushed_at": "2026-12-09T02:43:24Z",
+        "pushed_at": "2026-12-10T00:59:25Z",
         "created_at": "2021-01-08T05:16:31Z"
       },
       {
@@ -16574,7 +16574,7 @@
         "stars": 27,
         "forks": 18,
         "language": "C",
-        "pushed_at": "2026-12-08T15:35:02Z",
+        "pushed_at": "2026-12-09T15:35:36Z",
         "created_at": "2024-05-02T09:27:01Z"
       },
       {
@@ -16724,7 +16724,7 @@
         "stars": 0,
         "forks": 2,
         "language": "C++",
-        "pushed_at": "2026-12-08T03:53:01Z",
+        "pushed_at": "2026-12-10T01:01:14Z",
         "created_at": "2025-03-07T07:32:30Z"
       },
       {
@@ -18147,7 +18147,7 @@
         "description": "（无简介）",
         "url": "https://github.com/stm32-hotspot/ST-wireless-services-workshop",
         "stars": 4,
-        "forks": 2,
+        "forks": 3,
         "language": "C",
         "pushed_at": "2026-12-04T10:19:59Z",
         "created_at": "2026-03-23T12:42:08Z"
@@ -20797,7 +20797,7 @@
         "description": "（无简介）",
         "url": "https://github.com/openai/apps-sdk-ui",
         "stars": 1096,
-        "forks": 146,
+        "forks": 147,
         "language": "TypeScript",
         "pushed_at": "2026-05-20T00:30:48Z",
         "created_at": "2025-10-31T21:46:41Z"
@@ -20886,7 +20886,7 @@
         "name": "baselines",
         "description": "OpenAI Baselines: high-quality implementations of reinforcement learning algorithms",
         "url": "https://github.com/openai/baselines",
-        "stars": 16795,
+        "stars": 16796,
         "forks": 4911,
         "language": "Python",
         "pushed_at": "2024-08-01T21:31:33Z",
@@ -20946,7 +20946,7 @@
         "name": "build-hours",
         "description": "Build hours code to share.",
         "url": "https://github.com/openai/build-hours",
-        "stars": 863,
+        "stars": 864,
         "forks": 185,
         "language": "TypeScript",
         "pushed_at": "2026-11-13T17:09:04Z",
@@ -20977,7 +20977,7 @@
         "description": "The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language.",
         "url": "https://github.com/openai/chatgpt-retrieval-plugin",
         "stars": 21291,
-        "forks": 3568,
+        "forks": 3567,
         "language": "Python",
         "pushed_at": "2024-07-04T22:00:16Z",
         "created_at": "2023-03-23T06:06:22Z"
@@ -20986,7 +20986,7 @@
         "name": "chatkit-js",
         "description": "（无简介）",
         "url": "https://github.com/openai/chatkit-js",
-        "stars": 1971,
+        "stars": 1972,
         "forks": 198,
         "language": "TypeScript",
         "pushed_at": "2026-07-31T23:57:41Z",
@@ -21037,7 +21037,7 @@
         "description": "Open-source release accompanying Gao et al. 2025",
         "url": "https://github.com/openai/circuit_sparsity",
         "stars": 542,
-        "forks": 53,
+        "forks": 54,
         "language": "Python",
         "pushed_at": "2026-09-04T06:00:10Z",
         "created_at": "2025-10-30T21:06:34Z"
@@ -21046,8 +21046,8 @@
         "name": "CLIP",
         "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
         "url": "https://github.com/openai/CLIP",
-        "stars": 34714,
-        "forks": 4064,
+        "stars": 34715,
+        "forks": 4066,
         "language": "Jupyter Notebook",
         "pushed_at": "2026-03-25T18:46:40Z",
         "created_at": "2020-12-16T11:24:42Z"
@@ -21076,10 +21076,10 @@
         "name": "codex",
         "description": "Lightweight coding agent that runs in your terminal",
         "url": "https://github.com/openai/codex",
-        "stars": 137727,
-        "forks": 21799,
+        "stars": 137781,
+        "forks": 21812,
         "language": "Rust",
-        "pushed_at": "2026-12-09T09:44:38Z",
+        "pushed_at": "2026-12-10T01:16:10Z",
         "created_at": "2025-04-13T05:37:54Z"
       },
       {
@@ -21096,8 +21096,8 @@
         "name": "codex-plugin-cc",
         "description": "Use Codex from Claude Code to review code or delegate tasks.",
         "url": "https://github.com/openai/codex-plugin-cc",
-        "stars": 35821,
-        "forks": 2518,
+        "stars": 35835,
+        "forks": 2521,
         "language": "JavaScript",
         "pushed_at": "2026-07-08T00:17:31Z",
         "created_at": "2026-03-30T15:29:52Z"
@@ -21106,10 +21106,10 @@
         "name": "codex-security",
         "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
         "url": "https://github.com/openai/codex-security",
-        "stars": 14637,
-        "forks": 1173,
+        "stars": 14645,
+        "forks": 1174,
         "language": "TypeScript",
-        "pushed_at": "2026-12-09T09:35:06Z",
+        "pushed_at": "2026-12-10T01:14:57Z",
         "created_at": "2026-07-13T22:00:13Z"
       },
       {
@@ -21136,10 +21136,10 @@
         "name": "community-plugins",
         "description": "（无简介）",
         "url": "https://github.com/openai/community-plugins",
-        "stars": 26,
+        "stars": 27,
         "forks": 27,
         "language": "JavaScript",
-        "pushed_at": "2026-12-09T07:15:45Z",
+        "pushed_at": "2026-12-09T21:24:19Z",
         "created_at": "2026-08-21T19:54:17Z"
       },
       {
@@ -21336,8 +21336,8 @@
         "name": "evals",
         "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
         "url": "https://github.com/openai/evals",
-        "stars": 19859,
-        "forks": 3141,
+        "stars": 19862,
+        "forks": 3140,
         "language": "Python",
         "pushed_at": "2026-04-14T15:29:57Z",
         "created_at": "2023-01-23T20:51:04Z"
@@ -21369,7 +21369,7 @@
         "stars": 189,
         "forks": 28,
         "language": "Rust",
-        "pushed_at": "2026-12-09T03:40:04Z",
+        "pushed_at": "2026-12-10T01:12:08Z",
         "created_at": "2026-05-27T05:08:00Z"
       },
       {
@@ -21427,7 +21427,7 @@
         "description": "An official OpenAI toolkit for social scientists and data scientists to measure quantitative attributes in text, images, or audio using the GPT API.",
         "url": "https://github.com/openai/GABRIEL",
         "stars": 452,
-        "forks": 76,
+        "forks": 77,
         "language": "Jupyter Notebook",
         "pushed_at": "2026-07-15T19:04:05Z",
         "created_at": "2026-02-05T02:32:09Z"
@@ -21459,7 +21459,7 @@
         "stars": 318,
         "forks": 25,
         "language": "C",
-        "pushed_at": "2026-12-09T03:06:18Z",
+        "pushed_at": "2026-12-09T22:55:43Z",
         "created_at": "2026-07-10T00:55:53Z"
       },
       {
@@ -21526,7 +21526,7 @@
         "name": "gpt-2",
         "description": "Code for the paper \"Language Models are Unsupervised Multitask Learners\"",
         "url": "https://github.com/openai/gpt-2",
-        "stars": 25018,
+        "stars": 25017,
         "forks": 5972,
         "language": "Python",
         "pushed_at": "2024-08-14T10:50:53Z",
@@ -21546,7 +21546,7 @@
         "name": "gpt-3",
         "description": "GPT-3: Language Models are Few-Shot Learners",
         "url": "https://github.com/openai/gpt-3",
-        "stars": 15682,
+        "stars": 15683,
         "forks": 2243,
         "language": "未指定",
         "pushed_at": "2020-09-18T22:06:11Z",
@@ -21586,8 +21586,8 @@
         "name": "gpt-oss",
         "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
         "url": "https://github.com/openai/gpt-oss",
-        "stars": 20595,
-        "forks": 2208,
+        "stars": 20599,
+        "forks": 2209,
         "language": "Python",
         "pushed_at": "2026-10-29T16:42:13Z",
         "created_at": "2025-06-23T16:43:33Z"
@@ -21606,7 +21606,7 @@
         "name": "GPTs-are-GPTs",
         "description": "（无简介）",
         "url": "https://github.com/openai/GPTs-are-GPTs",
-        "stars": 106,
+        "stars": 107,
         "forks": 57,
         "language": "Jupyter Notebook",
         "pushed_at": "2025-10-04T00:18:48Z",
@@ -21626,7 +21626,7 @@
         "name": "grok",
         "description": "（无简介）",
         "url": "https://github.com/openai/grok",
-        "stars": 4274,
+        "stars": 4275,
         "forks": 594,
         "language": "Python",
         "pushed_at": "2024-03-19T07:03:15Z",
@@ -21646,8 +21646,8 @@
         "name": "gym",
         "description": "A toolkit for developing and comparing reinforcement learning algorithms.",
         "url": "https://github.com/openai/gym",
-        "stars": 37234,
-        "forks": 8657,
+        "stars": 37235,
+        "forks": 8658,
         "language": "Python",
         "pushed_at": "2026-03-26T23:13:27Z",
         "created_at": "2016-04-27T14:59:16Z"
@@ -21716,7 +21716,7 @@
         "name": "harmony",
         "description": "Renderer for the harmony response format to be used with gpt-oss",
         "url": "https://github.com/openai/harmony",
-        "stars": 4547,
+        "stars": 4548,
         "forks": 322,
         "language": "Rust",
         "pushed_at": "2026-04-08T23:52:09Z",
@@ -21729,14 +21729,14 @@
         "stars": 36,
         "forks": 12,
         "language": "Ruby",
-        "pushed_at": "2026-12-07T23:33:56Z",
+        "pushed_at": "2026-12-10T00:11:54Z",
         "created_at": "2026-04-15T17:07:01Z"
       },
       {
         "name": "human-eval",
         "description": "Code for the paper \"Evaluating Large Language Models Trained on Code\"",
         "url": "https://github.com/openai/human-eval",
-        "stars": 3440,
+        "stars": 3441,
         "forks": 483,
         "language": "Python",
         "pushed_at": "2026-10-16T19:05:13Z",
@@ -21796,7 +21796,7 @@
         "name": "improved-diffusion",
         "description": "Release for Improved Denoising Diffusion Probabilistic Models",
         "url": "https://github.com/openai/improved-diffusion",
-        "stars": 3858,
+        "stars": 3857,
         "forks": 543,
         "language": "Python",
         "pushed_at": "2024-07-18T02:45:29Z",
@@ -21976,8 +21976,8 @@
         "name": "math",
         "description": "（无简介）",
         "url": "https://github.com/openai/math",
-        "stars": 19105,
-        "forks": 2107,
+        "stars": 19120,
+        "forks": 2109,
         "language": "Lean",
         "pushed_at": "2026-12-05T01:03:57Z",
         "created_at": "2026-10-06T21:47:02Z"
@@ -21986,7 +21986,7 @@
         "name": "mcp-extensions",
         "description": "Build plugins that feel like native, first-class features of ChatGPT.",
         "url": "https://github.com/openai/mcp-extensions",
-        "stars": 1215,
+        "stars": 1216,
         "forks": 59,
         "language": "TypeScript",
         "pushed_at": "2026-11-10T22:55:15Z",
@@ -21996,8 +21996,8 @@
         "name": "mcpfs",
         "description": "MCP Filesystem Tools",
         "url": "https://github.com/openai/mcpfs",
-        "stars": 3448,
-        "forks": 189,
+        "stars": 3570,
+        "forks": 197,
         "language": "Rust",
         "pushed_at": "2026-12-01T22:52:24Z",
         "created_at": "2026-12-01T22:52:12Z"
@@ -22039,7 +22039,7 @@
         "stars": 1814,
         "forks": 268,
         "language": "Python",
-        "pushed_at": "2026-04-24T17:33:44Z",
+        "pushed_at": "2026-12-09T12:26:56Z",
         "created_at": "2024-10-08T17:07:40Z"
       },
       {
@@ -22217,19 +22217,19 @@
         "description": "A lightweight, powerful framework for multi-agent workflows and voice agents",
         "url": "https://github.com/openai/openai-agents-js",
         "stars": 4078,
-        "forks": 1040,
+        "forks": 1042,
         "language": "TypeScript",
-        "pushed_at": "2026-12-09T06:45:45Z",
+        "pushed_at": "2026-12-09T23:40:50Z",
         "created_at": "2025-05-31T00:08:49Z"
       },
       {
         "name": "openai-agents-python",
         "description": "A lightweight, powerful framework for multi-agent workflows",
         "url": "https://github.com/openai/openai-agents-python",
-        "stars": 31126,
-        "forks": 5197,
+        "stars": 31123,
+        "forks": 5199,
         "language": "Python",
-        "pushed_at": "2026-12-09T08:37:51Z",
+        "pushed_at": "2026-12-10T00:26:18Z",
         "created_at": "2025-03-11T03:42:36Z"
       },
       {
@@ -22276,7 +22276,7 @@
         "name": "openai-chatkit-advanced-samples",
         "description": "Starter app to build with OpenAI ChatKit SDK",
         "url": "https://github.com/openai/openai-chatkit-advanced-samples",
-        "stars": 675,
+        "stars": 676,
         "forks": 305,
         "language": "未指定",
         "pushed_at": "2026-08-01T01:12:25Z",
@@ -22296,17 +22296,17 @@
         "name": "openai-cli",
         "description": "Official CLI for the OpenAI API",
         "url": "https://github.com/openai/openai-cli",
-        "stars": 1200,
+        "stars": 1199,
         "forks": 99,
         "language": "Go",
-        "pushed_at": "2026-12-09T09:57:08Z",
+        "pushed_at": "2026-12-10T00:53:51Z",
         "created_at": "2026-05-01T16:40:05Z"
       },
       {
         "name": "openai-codemod",
         "description": "A Codex plugin for planning, executing, and independently verifying code migrations across languages, frameworks, and technology stacks.",
         "url": "https://github.com/openai/openai-codemod",
-        "stars": 77,
+        "stars": 78,
         "forks": 7,
         "language": "JavaScript",
         "pushed_at": "2026-11-24T19:50:08Z",
@@ -22316,10 +22316,10 @@
         "name": "openai-cookbook",
         "description": "Examples and guides for using the OpenAI API",
         "url": "https://github.com/openai/openai-cookbook",
-        "stars": 77746,
-        "forks": 13122,
+        "stars": 77759,
+        "forks": 13119,
         "language": "Jupyter Notebook",
-        "pushed_at": "2026-12-08T19:33:17Z",
+        "pushed_at": "2026-12-09T11:22:34Z",
         "created_at": "2022-03-11T02:08:53Z"
       },
       {
@@ -22337,7 +22337,7 @@
         "description": "Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments.",
         "url": "https://github.com/openai/openai-cua-sample-app",
         "stars": 1940,
-        "forks": 445,
+        "forks": 446,
         "language": "TypeScript",
         "pushed_at": "2026-10-19T06:01:47Z",
         "created_at": "2025-03-11T14:57:29Z"
@@ -22356,8 +22356,8 @@
         "name": "openai-developers-for-claude",
         "description": "OpenAI Developers plugin for Claude Code",
         "url": "https://github.com/openai/openai-developers-for-claude",
-        "stars": 47,
-        "forks": 19,
+        "stars": 48,
+        "forks": 20,
         "language": "JavaScript",
         "pushed_at": "2026-11-30T21:37:37Z",
         "created_at": "2026-05-11T23:08:28Z"
@@ -22376,7 +22376,7 @@
         "name": "openai-dotnet",
         "description": "The official .NET library for the OpenAI API",
         "url": "https://github.com/openai/openai-dotnet",
-        "stars": 2734,
+        "stars": 2735,
         "forks": 442,
         "language": "C#",
         "pushed_at": "2026-12-09T07:00:45Z",
@@ -22386,8 +22386,8 @@
         "name": "openai-fm",
         "description": "Code for openai.fm, a demo for the OpenAI Speech API",
         "url": "https://github.com/openai/openai-fm",
-        "stars": 2920,
-        "forks": 7931,
+        "stars": 2921,
+        "forks": 7932,
         "language": "TypeScript",
         "pushed_at": "2026-03-03T16:27:33Z",
         "created_at": "2025-04-15T14:32:07Z"
@@ -22406,17 +22406,17 @@
         "name": "openai-go",
         "description": "The official Go library for the OpenAI API",
         "url": "https://github.com/openai/openai-go",
-        "stars": 3562,
+        "stars": 3563,
         "forks": 366,
         "language": "Go",
-        "pushed_at": "2026-12-08T22:06:50Z",
+        "pushed_at": "2026-12-09T18:30:54Z",
         "created_at": "2024-07-22T19:29:26Z"
       },
       {
         "name": "openai-guardrails-js",
         "description": "OpenAI Guardrails - TypeScript / JavaScript",
         "url": "https://github.com/openai/openai-guardrails-js",
-        "stars": 118,
+        "stars": 119,
         "forks": 23,
         "language": "TypeScript",
         "pushed_at": "2026-12-07T11:53:39Z",
@@ -22459,7 +22459,7 @@
         "stars": 1577,
         "forks": 279,
         "language": "Kotlin",
-        "pushed_at": "2026-12-09T05:05:52Z",
+        "pushed_at": "2026-12-09T20:26:46Z",
         "created_at": "2024-10-31T17:42:57Z"
       },
       {
@@ -22497,7 +22497,7 @@
         "description": "（无简介）",
         "url": "https://github.com/openai/openai-mcpkit",
         "stars": 89,
-        "forks": 40,
+        "forks": 39,
         "language": "Python",
         "pushed_at": "2026-08-07T17:02:37Z",
         "created_at": "2025-10-31T20:41:28Z"
@@ -22506,10 +22506,10 @@
         "name": "openai-node",
         "description": "Official JavaScript / TypeScript library for the OpenAI API",
         "url": "https://github.com/openai/openai-node",
-        "stars": 11308,
-        "forks": 1644,
+        "stars": 11307,
+        "forks": 1641,
         "language": "TypeScript",
-        "pushed_at": "2026-12-08T21:45:09Z",
+        "pushed_at": "2026-12-09T22:20:14Z",
         "created_at": "2021-12-14T22:32:58Z"
       },
       {
@@ -22526,18 +22526,18 @@
         "name": "openai-python",
         "description": "The official Python library for the OpenAI API",
         "url": "https://github.com/openai/openai-python",
-        "stars": 32335,
-        "forks": 5800,
+        "stars": 32334,
+        "forks": 5796,
         "language": "Python",
-        "pushed_at": "2026-12-08T21:45:32Z",
+        "pushed_at": "2026-12-09T15:55:41Z",
         "created_at": "2020-10-25T23:23:54Z"
       },
       {
         "name": "openai-quickstart-node",
         "description": "Node.js example app from the OpenAI API quickstart tutorial",
         "url": "https://github.com/openai/openai-quickstart-node",
-        "stars": 2646,
-        "forks": 1929,
+        "stars": 2648,
+        "forks": 1928,
         "language": "JavaScript",
         "pushed_at": "2025-09-24T16:46:16Z",
         "created_at": "2022-01-20T23:34:55Z"
@@ -22557,7 +22557,7 @@
         "description": "This is a simple demonstration of more advanced, agentic patterns built on top of the Realtime API.",
         "url": "https://github.com/openai/openai-realtime-agents",
         "stars": 7022,
-        "forks": 1113,
+        "forks": 1114,
         "language": "TypeScript",
         "pushed_at": "2026-01-07T18:38:52Z",
         "created_at": "2025-01-16T01:29:28Z"
@@ -22576,7 +22576,7 @@
         "name": "openai-realtime-console",
         "description": "React app for inspecting, building and debugging with the Realtime API",
         "url": "https://github.com/openai/openai-realtime-console",
-        "stars": 3617,
+        "stars": 3618,
         "forks": 1402,
         "language": "JavaScript",
         "pushed_at": "2025-08-28T16:07:56Z",
@@ -22637,7 +22637,7 @@
         "description": "Starter app to build with the OpenAI Responses API",
         "url": "https://github.com/openai/openai-responses-starter-app",
         "stars": 888,
-        "forks": 305,
+        "forks": 306,
         "language": "TypeScript",
         "pushed_at": "2025-12-15T22:13:56Z",
         "created_at": "2025-03-11T14:29:27Z"
@@ -22649,7 +22649,7 @@
         "stars": 484,
         "forks": 69,
         "language": "Ruby",
-        "pushed_at": "2026-12-09T09:47:41Z",
+        "pushed_at": "2026-12-09T15:54:59Z",
         "created_at": "2025-03-05T18:31:42Z"
       },
       {
@@ -22716,10 +22716,10 @@
         "name": "orchard",
         "description": "Orchestrator for running Tart Virtual Machines on a cluster of Apple Silicon devices",
         "url": "https://github.com/openai/orchard",
-        "stars": 639,
-        "forks": 79,
+        "stars": 640,
+        "forks": 80,
         "language": "Go",
-        "pushed_at": "2026-12-09T06:59:06Z",
+        "pushed_at": "2026-12-09T23:01:16Z",
         "created_at": "2023-01-05T16:15:26Z"
       },
       {
@@ -22796,7 +22796,7 @@
         "name": "php2shell-checker",
         "description": "（无简介）",
         "url": "https://github.com/openai/php2shell-checker",
-        "stars": 1471,
+        "stars": 1470,
         "forks": 149,
         "language": "JavaScript",
         "pushed_at": "2026-10-22T22:55:16Z",
@@ -22816,7 +22816,7 @@
         "name": "planttalk",
         "description": "Give your houseplants a voice with ChatGPT.",
         "url": "https://github.com/openai/planttalk",
-        "stars": 319,
+        "stars": 320,
         "forks": 37,
         "language": "TypeScript",
         "pushed_at": "2026-06-30T02:26:08Z",
@@ -22826,10 +22826,10 @@
         "name": "plugins",
         "description": "OpenAI Plugins",
         "url": "https://github.com/openai/plugins",
-        "stars": 8621,
-        "forks": 1160,
+        "stars": 8626,
+        "forks": 1163,
         "language": "JavaScript",
-        "pushed_at": "2026-12-08T04:49:50Z",
+        "pushed_at": "2026-12-09T17:49:47Z",
         "created_at": "2026-03-04T21:52:32Z"
       },
       {
@@ -22886,7 +22886,7 @@
         "name": "privacy-filter",
         "description": "OpenAI Privacy Filter",
         "url": "https://github.com/openai/privacy-filter",
-        "stars": 2833,
+        "stars": 2834,
         "forks": 252,
         "language": "Python",
         "pushed_at": "2026-04-22T19:55:02Z",
@@ -22896,7 +22896,7 @@
         "name": "prm800k",
         "description": "800,000 step-level correctness labels on LLM solutions to MATH problems",
         "url": "https://github.com/openai/prm800k",
-        "stars": 2152,
+        "stars": 2151,
         "forks": 133,
         "language": "Python",
         "pushed_at": "2023-06-01T17:41:14Z",
@@ -23167,7 +23167,7 @@
         "description": "Sign-in with ChatGPT DevKit — local SDK, reusable React components, design assets, and the Paste Perfect desktop example.",
         "url": "https://github.com/openai/sign-in-with-chatgpt-devkit",
         "stars": 485,
-        "forks": 44,
+        "forks": 45,
         "language": "TypeScript",
         "pushed_at": "2026-10-07T16:37:23Z",
         "created_at": "2026-09-29T01:43:11Z"
@@ -23206,7 +23206,7 @@
         "name": "skills",
         "description": "Skills Catalog for Codex",
         "url": "https://github.com/openai/skills",
-        "stars": 29398,
+        "stars": 29412,
         "forks": 2096,
         "language": "Python",
         "pushed_at": "2026-10-28T17:31:41Z",
@@ -23316,7 +23316,7 @@
         "name": "swarm",
         "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
         "url": "https://github.com/openai/swarm",
-        "stars": 22271,
+        "stars": 22275,
         "forks": 2368,
         "language": "Python",
         "pushed_at": "2026-04-15T17:10:28Z",
@@ -23336,8 +23336,8 @@
         "name": "symphony",
         "description": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",
         "url": "https://github.com/openai/symphony",
-        "stars": 28351,
-        "forks": 2916,
+        "stars": 28366,
+        "forks": 2917,
         "language": "Elixir",
         "pushed_at": "2026-09-15T22:14:59Z",
         "created_at": "2026-02-26T21:54:00Z"
@@ -23356,10 +23356,10 @@
         "name": "tart",
         "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
         "url": "https://github.com/openai/tart",
-        "stars": 8225,
-        "forks": 468,
+        "stars": 8231,
+        "forks": 466,
         "language": "Swift",
-        "pushed_at": "2026-12-08T18:02:31Z",
+        "pushed_at": "2026-12-09T23:53:50Z",
         "created_at": "2022-02-01T11:22:40Z"
       },
       {
@@ -23369,7 +23369,7 @@
         "stars": 46,
         "forks": 23,
         "language": "Go",
-        "pushed_at": "2026-12-08T21:17:18Z",
+        "pushed_at": "2026-12-09T22:55:00Z",
         "created_at": "2025-04-07T13:20:23Z"
       },
       {
@@ -23416,8 +23416,8 @@
         "name": "textgrain",
         "description": "Python reference implementation of \"textGrain: Entropy-Calibrated Watermarking for Language Model Text.\"",
         "url": "https://github.com/openai/textgrain",
-        "stars": 6,
-        "forks": 1,
+        "stars": 34,
+        "forks": 4,
         "language": "Python",
         "pushed_at": "2026-12-08T19:43:33Z",
         "created_at": "2026-12-07T21:49:46Z"
@@ -23426,11 +23426,21 @@
         "name": "tiktoken",
         "description": "tiktoken is a fast BPE tokeniser for use with OpenAI's models.",
         "url": "https://github.com/openai/tiktoken",
-        "stars": 19805,
-        "forks": 1716,
+        "stars": 19808,
+        "forks": 1717,
         "language": "Python",
         "pushed_at": "2026-11-08T08:48:20Z",
         "created_at": "2022-12-01T23:22:11Z"
+      },
+      {
+        "name": "traces.gl",
+        "description": "（无简介）",
+        "url": "https://github.com/openai/traces.gl",
+        "stars": 0,
+        "forks": 0,
+        "language": "TypeScript",
+        "pushed_at": "2026-12-09T18:34:54Z",
+        "created_at": "2026-12-09T18:34:37Z"
       },
       {
         "name": "train-procgen",
@@ -23456,10 +23466,10 @@
         "name": "tunnel-client",
         "description": "Customer-run client for Secure MCP Tunnel: connect private or localhost MCP servers to ChatGPT, Codex, the Responses API, and AgentKit without exposing them to the public internet.",
         "url": "https://github.com/openai/tunnel-client",
-        "stars": 682,
-        "forks": 153,
+        "stars": 685,
+        "forks": 152,
         "language": "Go",
-        "pushed_at": "2026-12-09T03:12:24Z",
+        "pushed_at": "2026-12-10T01:03:49Z",
         "created_at": "2025-12-10T00:39:35Z"
       },
       {
@@ -23576,8 +23586,8 @@
         "name": "whisper",
         "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
         "url": "https://github.com/openai/whisper",
-        "stars": 114472,
-        "forks": 13864,
+        "stars": 114428,
+        "forks": 13860,
         "language": "Python",
         "pushed_at": "2026-08-31T17:19:19Z",
         "created_at": "2022-09-16T20:02:54Z"
@@ -23652,7 +23662,7 @@
         "description": "Arm C Language Extensions (ACLE)",
         "url": "https://github.com/ARM-software/acle",
         "stars": 135,
-        "forks": 81,
+        "forks": 82,
         "language": "Python",
         "pushed_at": "2026-12-04T14:48:51Z",
         "created_at": "2021-03-10T11:13:46Z"
@@ -23732,7 +23742,7 @@
         "description": "Read-only mirror of Trusted Firmware-A",
         "url": "https://github.com/ARM-software/arm-trusted-firmware",
         "stars": 2292,
-        "forks": 1634,
+        "forks": 1635,
         "language": "C",
         "pushed_at": "2026-12-02T04:46:16Z",
         "created_at": "2013-10-21T11:39:00Z"
@@ -23772,9 +23782,9 @@
         "description": "The Arm ASTC Encoder, a compressor command line tool and codec library for the Adaptive Scalable Texture Compression image format.",
         "url": "https://github.com/ARM-software/astc-encoder",
         "stars": 1328,
-        "forks": 303,
+        "forks": 302,
         "language": "C++",
-        "pushed_at": "2026-12-08T17:52:30Z",
+        "pushed_at": "2026-12-09T22:35:23Z",
         "created_at": "2015-04-29T14:51:23Z"
       },
       {
@@ -24062,7 +24072,7 @@
         "description": "CMSIS-DSP embedded compute library for Cortex-M and Cortex-A",
         "url": "https://github.com/ARM-software/CMSIS-DSP",
         "stars": 1146,
-        "forks": 266,
+        "forks": 267,
         "language": "C",
         "pushed_at": "2026-11-19T07:01:43Z",
         "created_at": "2022-06-01T14:44:12Z"
@@ -24081,7 +24091,7 @@
         "name": "CMSIS-FreeRTOS",
         "description": "FreeRTOS adaptation for CMSIS-RTOS Version 2",
         "url": "https://github.com/ARM-software/CMSIS-FreeRTOS",
-        "stars": 657,
+        "stars": 656,
         "forks": 180,
         "language": "C",
         "pushed_at": "2026-12-01T07:14:22Z",
@@ -24202,7 +24212,7 @@
         "description": "CMSIS Version 5 Development Repository",
         "url": "https://github.com/ARM-software/CMSIS_5",
         "stars": 1600,
-        "forks": 1099,
+        "forks": 1100,
         "language": "C",
         "pushed_at": "2024-09-03T14:33:59Z",
         "created_at": "2016-02-18T08:04:18Z"
@@ -24244,7 +24254,7 @@
         "stars": 3215,
         "forks": 832,
         "language": "C++",
-        "pushed_at": "2026-12-03T10:13:22Z",
+        "pushed_at": "2026-12-09T15:03:39Z",
         "created_at": "2017-03-10T14:51:43Z"
       },
       {
@@ -24334,7 +24344,7 @@
         "stars": 138,
         "forks": 52,
         "language": "C",
-        "pushed_at": "2026-10-29T15:46:46Z",
+        "pushed_at": "2026-12-09T13:01:35Z",
         "created_at": "2016-12-14T09:55:31Z"
       },
       {
@@ -24544,7 +24554,7 @@
         "stars": 1,
         "forks": 1,
         "language": "Go",
-        "pushed_at": "2026-12-09T00:35:45Z",
+        "pushed_at": "2026-12-09T17:00:46Z",
         "created_at": "2026-08-04T16:20:34Z"
       },
       {
@@ -24554,7 +24564,7 @@
         "stars": 41,
         "forks": 8,
         "language": "Go",
-        "pushed_at": "2026-12-09T00:00:33Z",
+        "pushed_at": "2026-12-09T16:41:06Z",
         "created_at": "2021-08-06T12:57:47Z"
       },
       {
@@ -24604,7 +24614,7 @@
         "stars": 215,
         "forks": 31,
         "language": "Assembly",
-        "pushed_at": "2026-12-07T15:07:26Z",
+        "pushed_at": "2026-12-09T14:35:25Z",
         "created_at": "2025-01-23T14:23:07Z"
       },
       {
@@ -25404,7 +25414,7 @@
         "stars": 9,
         "forks": 14,
         "language": "C++",
-        "pushed_at": "2026-12-08T16:03:35Z",
+        "pushed_at": "2026-12-09T15:34:56Z",
         "created_at": "2022-02-02T15:59:29Z"
       },
       {
@@ -25739,7 +25749,7 @@
         "stars": 0,
         "forks": 0,
         "language": "Python",
-        "pushed_at": "2026-12-03T12:41:49Z",
+        "pushed_at": "2026-12-09T14:51:57Z",
         "created_at": "2026-12-03T12:26:32Z"
       },
       {
@@ -25819,7 +25829,7 @@
         "stars": 41,
         "forks": 41,
         "language": "C",
-        "pushed_at": "2026-12-09T00:49:50Z",
+        "pushed_at": "2026-12-10T00:54:22Z",
         "created_at": "2024-11-22T12:00:48Z"
       },
       {
@@ -25857,7 +25867,7 @@
         "description": "NCS Add ons doc landing page",
         "url": "https://github.com/nrfconnect/ncs-addons-doc",
         "stars": 0,
-        "forks": 2,
+        "forks": 3,
         "language": "Python",
         "pushed_at": "2026-11-30T13:43:17Z",
         "created_at": "2026-09-25T10:47:28Z"
@@ -25869,7 +25879,7 @@
         "stars": 8,
         "forks": 31,
         "language": "TypeScript",
-        "pushed_at": "2026-12-09T00:56:53Z",
+        "pushed_at": "2026-12-09T14:42:32Z",
         "created_at": "2023-09-15T10:34:19Z"
       },
       {
@@ -25949,7 +25959,7 @@
         "stars": 20,
         "forks": 40,
         "language": "C",
-        "pushed_at": "2026-12-08T16:32:06Z",
+        "pushed_at": "2026-12-09T18:31:50Z",
         "created_at": "2025-09-15T09:20:09Z"
       },
       {
@@ -26049,7 +26059,7 @@
         "stars": 27,
         "forks": 21,
         "language": "C",
-        "pushed_at": "2026-12-09T10:07:53Z",
+        "pushed_at": "2026-12-09T14:13:00Z",
         "created_at": "2025-07-24T11:39:06Z"
       },
       {
@@ -26069,7 +26079,7 @@
         "stars": 4,
         "forks": 32,
         "language": "C",
-        "pushed_at": "2026-12-08T09:03:50Z",
+        "pushed_at": "2026-12-09T21:18:23Z",
         "created_at": "2022-03-10T15:40:05Z"
       },
       {
@@ -26109,7 +26119,7 @@
         "stars": 87,
         "forks": 272,
         "language": "C",
-        "pushed_at": "2026-12-08T16:33:30Z",
+        "pushed_at": "2026-12-09T14:04:38Z",
         "created_at": "2018-02-05T14:45:56Z"
       },
       {
@@ -26127,9 +26137,9 @@
         "description": "nRF Connect SDK main repository",
         "url": "https://github.com/nrfconnect/sdk-nrf",
         "stars": 1465,
-        "forks": 1610,
+        "forks": 1611,
         "language": "C",
-        "pushed_at": "2026-12-09T10:13:33Z",
+        "pushed_at": "2026-12-09T21:15:59Z",
         "created_at": "2018-02-14T13:50:55Z"
       },
       {
@@ -26139,7 +26149,7 @@
         "stars": 34,
         "forks": 46,
         "language": "C",
-        "pushed_at": "2026-12-08T09:28:53Z",
+        "pushed_at": "2026-12-09T11:16:14Z",
         "created_at": "2024-10-14T12:43:23Z"
       },
       {
@@ -26167,9 +26177,9 @@
         "description": "Nordic common libraries",
         "url": "https://github.com/nrfconnect/sdk-nrfxlib",
         "stars": 181,
-        "forks": 378,
+        "forks": 379,
         "language": "C",
-        "pushed_at": "2026-12-09T08:23:57Z",
+        "pushed_at": "2026-12-09T13:11:31Z",
         "created_at": "2018-09-21T11:46:24Z"
       },
       {
@@ -26289,7 +26299,7 @@
         "stars": 449,
         "forks": 820,
         "language": "C",
-        "pushed_at": "2026-12-09T09:30:23Z",
+        "pushed_at": "2026-12-09T21:18:19Z",
         "created_at": "2018-02-05T14:45:23Z"
       },
       {
@@ -26331,8 +26341,8 @@
         "name": ".github",
         "description": "default configuration for @google repos",
         "url": "https://github.com/google/.github",
-        "stars": 144,
-        "forks": 436,
+        "stars": 143,
+        "forks": 437,
         "language": "未指定",
         "pushed_at": "2025-03-15T06:20:32Z",
         "created_at": "2019-02-15T18:14:38Z"
@@ -26381,10 +26391,10 @@
         "name": "aarch64-esr-decoder",
         "description": "A utility for decoding aarch64 ESR register values.",
         "url": "https://github.com/google/aarch64-esr-decoder",
-        "stars": 124,
+        "stars": 122,
         "forks": 30,
         "language": "Rust",
-        "pushed_at": "2026-12-08T21:23:22Z",
+        "pushed_at": "2026-12-09T11:13:07Z",
         "created_at": "2021-11-04T17:03:27Z"
       },
       {
@@ -26411,7 +26421,7 @@
         "name": "abfs",
         "description": "（无简介）",
         "url": "https://github.com/google/abfs",
-        "stars": 195,
+        "stars": 197,
         "forks": 30,
         "language": "Go",
         "pushed_at": "2026-11-16T03:08:51Z",
@@ -26421,7 +26431,7 @@
         "name": "abfs-casfs",
         "description": "（无简介）",
         "url": "https://github.com/google/abfs-casfs",
-        "stars": 38,
+        "stars": 39,
         "forks": 9,
         "language": "C",
         "pushed_at": "2026-12-03T01:13:06Z",
@@ -26722,59 +26732,59 @@
         "description": "An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
         "url": "https://github.com/google/adk-docs",
         "stars": 1558,
-        "forks": 1569,
+        "forks": 1571,
         "language": "Shell",
-        "pushed_at": "2026-12-09T01:53:33Z",
+        "pushed_at": "2026-12-10T00:30:28Z",
         "created_at": "2025-04-01T20:44:41Z"
       },
       {
         "name": "adk-go",
         "description": "An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
         "url": "https://github.com/google/adk-go",
-        "stars": 9066,
-        "forks": 1027,
+        "stars": 9069,
+        "forks": 1028,
         "language": "Go",
-        "pushed_at": "2026-12-09T10:15:29Z",
+        "pushed_at": "2026-12-09T22:33:52Z",
         "created_at": "2025-05-05T17:16:26Z"
       },
       {
         "name": "adk-java",
         "description": "An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
         "url": "https://github.com/google/adk-java",
-        "stars": 1793,
-        "forks": 464,
+        "stars": 1795,
+        "forks": 465,
         "language": "Java",
-        "pushed_at": "2026-12-09T09:58:31Z",
+        "pushed_at": "2026-12-09T19:46:59Z",
         "created_at": "2025-05-05T17:16:25Z"
       },
       {
         "name": "adk-js",
         "description": "An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
         "url": "https://github.com/google/adk-js",
-        "stars": 1519,
-        "forks": 282,
+        "stars": 1523,
+        "forks": 283,
         "language": "TypeScript",
-        "pushed_at": "2026-12-09T10:11:22Z",
+        "pushed_at": "2026-12-10T01:13:14Z",
         "created_at": "2025-08-14T01:57:35Z"
       },
       {
         "name": "adk-kotlin",
         "description": "（无简介）",
         "url": "https://github.com/google/adk-kotlin",
-        "stars": 322,
+        "stars": 323,
         "forks": 60,
         "language": "Kotlin",
-        "pushed_at": "2026-12-09T10:21:23Z",
+        "pushed_at": "2026-12-09T22:44:35Z",
         "created_at": "2026-05-12T17:04:15Z"
       },
       {
         "name": "adk-python",
         "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
         "url": "https://github.com/google/adk-python",
-        "stars": 22607,
-        "forks": 4537,
+        "stars": 22608,
+        "forks": 4539,
         "language": "Python",
-        "pushed_at": "2026-12-09T06:41:47Z",
+        "pushed_at": "2026-12-10T01:03:36Z",
         "created_at": "2025-04-01T20:44:40Z"
       },
       {
@@ -26791,10 +26801,10 @@
         "name": "adk-recipes",
         "description": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
         "url": "https://github.com/google/adk-recipes",
-        "stars": 10768,
-        "forks": 2992,
+        "stars": 10777,
+        "forks": 2994,
         "language": "Python",
-        "pushed_at": "2026-12-08T21:00:16Z",
+        "pushed_at": "2026-12-09T17:49:30Z",
         "created_at": "2025-04-01T20:44:42Z"
       },
       {
@@ -26894,7 +26904,7 @@
         "stars": 1,
         "forks": 1,
         "language": "Rust",
-        "pushed_at": "2026-12-09T05:22:04Z",
+        "pushed_at": "2026-12-10T00:26:20Z",
         "created_at": "2026-11-12T15:24:36Z"
       },
       {
@@ -26911,8 +26921,8 @@
         "name": "AFL",
         "description": "american fuzzy lop - a security-oriented fuzzer",
         "url": "https://github.com/google/AFL",
-        "stars": 4205,
-        "forks": 674,
+        "stars": 4204,
+        "forks": 675,
         "language": "C",
         "pushed_at": "2021-07-05T14:02:41Z",
         "created_at": "2019-07-25T16:50:06Z"
@@ -26971,8 +26981,8 @@
         "name": "agentmesh",
         "description": "Agent Mesh",
         "url": "https://github.com/google/agentmesh",
-        "stars": 1909,
-        "forks": 262,
+        "stars": 1912,
+        "forks": 263,
         "language": "Go",
         "pushed_at": "2026-12-09T10:11:29Z",
         "created_at": "2026-04-21T15:15:58Z"
@@ -26981,18 +26991,18 @@
         "name": "agents-cli",
         "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
         "url": "https://github.com/google/agents-cli",
-        "stars": 6538,
-        "forks": 760,
+        "stars": 6544,
+        "forks": 759,
         "language": "Python",
-        "pushed_at": "2026-12-02T14:12:06Z",
+        "pushed_at": "2026-12-09T17:01:01Z",
         "created_at": "2026-04-08T17:09:55Z"
       },
       {
         "name": "agents-cli-extensions",
         "description": "（无简介）",
         "url": "https://github.com/google/agents-cli-extensions",
-        "stars": 12,
-        "forks": 3,
+        "stars": 11,
+        "forks": 4,
         "language": "Python",
         "pushed_at": "2026-12-02T14:22:29Z",
         "created_at": "2026-11-10T08:08:26Z"
@@ -27121,7 +27131,7 @@
         "name": "aistplusplus_api",
         "description": "API to support AIST++ Dataset: https://google.github.io/aistplusplus_dataset",
         "url": "https://github.com/google/aistplusplus_api",
-        "stars": 391,
+        "stars": 390,
         "forks": 68,
         "language": "Python",
         "pushed_at": "2023-04-10T00:02:26Z",
@@ -27211,7 +27221,7 @@
         "name": "alertmanager-irc-relay",
         "description": "Send Prometheus Alerts to IRC using Webhooks",
         "url": "https://github.com/google/alertmanager-irc-relay",
-        "stars": 59,
+        "stars": 60,
         "forks": 21,
         "language": "Go",
         "pushed_at": "2024-01-23T23:13:38Z",
@@ -27224,7 +27234,7 @@
         "stars": 404,
         "forks": 38,
         "language": "Rust",
-        "pushed_at": "2026-12-09T03:58:51Z",
+        "pushed_at": "2026-12-10T00:25:37Z",
         "created_at": "2024-04-25T02:06:33Z"
       },
       {
@@ -27254,7 +27264,7 @@
         "stars": 491,
         "forks": 90,
         "language": "Java",
-        "pushed_at": "2026-12-08T22:05:39Z",
+        "pushed_at": "2026-12-09T17:55:27Z",
         "created_at": "2015-02-12T00:29:58Z"
       },
       {
@@ -27454,7 +27464,7 @@
         "stars": 763,
         "forks": 277,
         "language": "C++",
-        "pushed_at": "2026-12-09T06:55:38Z",
+        "pushed_at": "2026-12-10T01:00:33Z",
         "created_at": "2017-12-13T19:42:51Z"
       },
       {
@@ -27671,10 +27681,10 @@
         "name": "angle",
         "description": "A conformant OpenGL ES implementation for Windows, Mac, Linux, iOS and Android.",
         "url": "https://github.com/google/angle",
-        "stars": 4138,
+        "stars": 4139,
         "forks": 784,
         "language": "C++",
-        "pushed_at": "2026-12-09T08:34:52Z",
+        "pushed_at": "2026-12-10T00:30:58Z",
         "created_at": "2014-08-26T14:59:07Z"
       },
       {
@@ -27731,10 +27741,10 @@
         "name": "anneal",
         "description": "Formal verification for Rust programs in Lean 4",
         "url": "https://github.com/google/anneal",
-        "stars": 1675,
-        "forks": 44,
+        "stars": 2743,
+        "forks": 67,
         "language": "Lean",
-        "pushed_at": "2026-12-09T10:22:07Z",
+        "pushed_at": "2026-12-10T01:11:40Z",
         "created_at": "2026-11-24T18:24:40Z"
       },
       {
@@ -27851,7 +27861,7 @@
         "name": "apis-client-generator",
         "description": "The Google APIs Client Generator is a tool for generating client libraries for APIs based on the Google API Discovery format. It is based on the same core technology Google uses to publish their API libraries.  Current support is for C++, C#/.NET, Dart, Java, Java/GWT, and PHP.",
         "url": "https://github.com/google/apis-client-generator",
-        "stars": 162,
+        "stars": 163,
         "forks": 52,
         "language": "Python",
         "pushed_at": "2021-01-25T17:11:53Z",
@@ -28034,7 +28044,7 @@
         "stars": 65,
         "forks": 13,
         "language": "TypeScript",
-        "pushed_at": "2026-12-02T14:42:27Z",
+        "pushed_at": "2026-12-09T14:26:12Z",
         "created_at": "2022-11-30T16:11:14Z"
       },
       {
@@ -28181,8 +28191,8 @@
         "name": "artemis",
         "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
         "url": "https://github.com/google/artemis",
-        "stars": 18747,
-        "forks": 2123,
+        "stars": 18825,
+        "forks": 2135,
         "language": "Python",
         "pushed_at": "2026-10-01T21:37:15Z",
         "created_at": "2026-08-13T17:59:37Z"
@@ -28351,7 +28361,7 @@
         "name": "atheris",
         "description": "（无简介）",
         "url": "https://github.com/google/atheris",
-        "stars": 1711,
+        "stars": 1712,
         "forks": 136,
         "language": "Python",
         "pushed_at": "2026-06-17T17:35:18Z",
@@ -28591,7 +28601,7 @@
         "name": "automl",
         "description": "Google Brain AutoML",
         "url": "https://github.com/google/automl",
-        "stars": 6478,
+        "stars": 6477,
         "forks": 1461,
         "language": "Jupyter Notebook",
         "pushed_at": "2025-03-02T07:46:39Z",
@@ -28614,7 +28624,7 @@
         "stars": 211,
         "forks": 48,
         "language": "Rust",
-        "pushed_at": "2026-12-09T09:36:40Z",
+        "pushed_at": "2026-12-09T14:32:17Z",
         "created_at": "2023-04-07T15:43:22Z"
       },
       {
@@ -28661,10 +28671,10 @@
         "name": "ax",
         "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
         "url": "https://github.com/google/ax",
-        "stars": 15144,
-        "forks": 841,
+        "stars": 15181,
+        "forks": 846,
         "language": "Go",
-        "pushed_at": "2026-12-08T22:21:22Z",
+        "pushed_at": "2026-12-09T21:41:33Z",
         "created_at": "2026-03-30T17:55:01Z"
       },
       {
@@ -28771,7 +28781,7 @@
         "name": "bazel-common",
         "description": "Common functionality for some Google open-source libraries that are built with Bazel",
         "url": "https://github.com/google/bazel-common",
-        "stars": 90,
+        "stars": 89,
         "forks": 48,
         "language": "Starlark",
         "pushed_at": "2026-12-07T22:24:41Z",
@@ -28934,7 +28944,7 @@
         "stars": 8,
         "forks": 4,
         "language": "Rust",
-        "pushed_at": "2026-12-09T06:11:03Z",
+        "pushed_at": "2026-12-10T01:15:01Z",
         "created_at": "2026-10-15T21:23:57Z"
       },
       {
@@ -28994,7 +29004,7 @@
         "stars": 299,
         "forks": 70,
         "language": "Python",
-        "pushed_at": "2026-12-08T23:38:51Z",
+        "pushed_at": "2026-12-09T18:36:56Z",
         "created_at": "2023-07-17T22:06:16Z"
       },
       {
@@ -29021,7 +29031,7 @@
         "name": "bindiff",
         "description": "Quickly find differences and similarities in disassembled code",
         "url": "https://github.com/google/bindiff",
-        "stars": 3263,
+        "stars": 3265,
         "forks": 249,
         "language": "Java",
         "pushed_at": "2026-12-03T17:08:49Z",
@@ -29031,7 +29041,7 @@
         "name": "binexport",
         "description": "Export disassemblies into Protocol Buffers",
         "url": "https://github.com/google/binexport",
-        "stars": 1220,
+        "stars": 1221,
         "forks": 251,
         "language": "C++",
         "pushed_at": "2026-12-04T22:09:24Z",
@@ -29114,7 +29124,7 @@
         "stars": 5582,
         "forks": 384,
         "language": "C++",
-        "pushed_at": "2026-12-09T02:05:43Z",
+        "pushed_at": "2026-12-09T22:50:43Z",
         "created_at": "2016-11-07T17:04:01Z"
       },
       {
@@ -29261,10 +29271,10 @@
         "name": "boringssl",
         "description": "Mirror of BoringSSL",
         "url": "https://github.com/google/boringssl",
-        "stars": 2317,
+        "stars": 2319,
         "forks": 935,
         "language": "C++",
-        "pushed_at": "2026-12-09T06:26:09Z",
+        "pushed_at": "2026-12-09T21:41:03Z",
         "created_at": "2016-03-05T00:45:11Z"
       },
       {
@@ -29411,8 +29421,8 @@
         "name": "brotli",
         "description": "Brotli compression format",
         "url": "https://github.com/google/brotli",
-        "stars": 15296,
-        "forks": 1425,
+        "stars": 15299,
+        "forks": 1426,
         "language": "TypeScript",
         "pushed_at": "2026-12-03T11:09:53Z",
         "created_at": "2014-10-09T14:35:14Z"
@@ -29524,7 +29534,7 @@
         "stars": 1813,
         "forks": 56,
         "language": "Python",
-        "pushed_at": "2026-12-09T07:32:07Z",
+        "pushed_at": "2026-12-09T22:46:20Z",
         "created_at": "2021-11-18T00:28:23Z"
       },
       {
@@ -29534,7 +29544,7 @@
         "stars": 22,
         "forks": 13,
         "language": "TypeScript",
-        "pushed_at": "2026-12-07T11:17:24Z",
+        "pushed_at": "2026-12-09T14:56:47Z",
         "created_at": "2022-01-12T06:03:46Z"
       },
       {
@@ -29552,7 +29562,7 @@
         "description": "（无简介）",
         "url": "https://github.com/google/bughunters",
         "stars": 350,
-        "forks": 66,
+        "forks": 65,
         "language": "未指定",
         "pushed_at": "2026-12-08T16:04:35Z",
         "created_at": "2023-12-13T15:21:45Z"
@@ -29571,7 +29581,7 @@
         "name": "building-secure-and-reliable-systems",
         "description": "This repository contains the content of the book \"Building Secure and Reliable Systems\" by Heather Adkins, Betsy Beyer, Paul Blankinship, Piotr Lewandowski, Ana Oprea, and Adam Stubblefield. Google wrote this book aiming to share knowledge about our experience in building secure systems at scale. This is not an officially supported Google product.",
         "url": "https://github.com/google/building-secure-and-reliable-systems",
-        "stars": 172,
+        "stars": 173,
         "forks": 44,
         "language": "HTML",
         "pushed_at": "2023-05-23T23:56:49Z",
@@ -29601,7 +29611,7 @@
         "name": "built_value.dart",
         "description": "Immutable value types, enum classes, and serialization.",
         "url": "https://github.com/google/built_value.dart",
-        "stars": 883,
+        "stars": 882,
         "forks": 195,
         "language": "Dart",
         "pushed_at": "2026-12-04T09:34:03Z",
@@ -29654,14 +29664,14 @@
         "stars": 599,
         "forks": 158,
         "language": "Python",
-        "pushed_at": "2026-12-09T09:05:28Z",
+        "pushed_at": "2026-12-09T11:44:36Z",
         "created_at": "2022-05-16T20:00:42Z"
       },
       {
         "name": "bundletool",
         "description": "Bundletool is a command-line tool to manipulate Android App Bundles",
         "url": "https://github.com/google/bundletool",
-        "stars": 4058,
+        "stars": 4057,
         "forks": 434,
         "language": "Java",
         "pushed_at": "2025-12-15T20:10:39Z",
@@ -29741,7 +29751,7 @@
         "name": "cabbie",
         "description": "A client side tool for managing the installation of Microsoft Windows updates on a device.",
         "url": "https://github.com/google/cabbie",
-        "stars": 107,
+        "stars": 104,
         "forks": 23,
         "language": "Go",
         "pushed_at": "2026-11-30T19:36:11Z",
@@ -29751,7 +29761,7 @@
         "name": "cadvisor",
         "description": "Analyzes resource usage and performance characteristics of running containers.",
         "url": "https://github.com/google/cadvisor",
-        "stars": 19575,
+        "stars": 19576,
         "forks": 2514,
         "language": "Go",
         "pushed_at": "2026-11-20T16:00:13Z",
@@ -29861,10 +29871,10 @@
         "name": "cameratrapai",
         "description": "AI models trained by Google to classify species in images from motion-triggered wildlife cameras.",
         "url": "https://github.com/google/cameratrapai",
-        "stars": 595,
+        "stars": 596,
         "forks": 74,
         "language": "Python",
-        "pushed_at": "2026-12-02T23:47:01Z",
+        "pushed_at": "2026-12-09T20:00:53Z",
         "created_at": "2024-09-06T17:43:58Z"
       },
       {
@@ -29921,7 +29931,7 @@
         "name": "capirca",
         "description": "Multi-platform ACL generation system",
         "url": "https://github.com/google/capirca",
-        "stars": 860,
+        "stars": 859,
         "forks": 220,
         "language": "Python",
         "pushed_at": "2026-12-08T22:06:14Z",
@@ -30122,7 +30132,7 @@
         "description": "An R package for causal inference in time series",
         "url": "https://github.com/google/CausalImpact",
         "stars": 1868,
-        "forks": 264,
+        "forks": 265,
         "language": "R",
         "pushed_at": "2026-03-31T04:46:51Z",
         "created_at": "2014-08-08T17:16:13Z"
@@ -30141,10 +30151,10 @@
         "name": "cc-device-plugin",
         "description": "A Kubernetes device plugin that exposes Confidential Computing devices to workloads in Google Kubernetes Engine (GKE) clusters.",
         "url": "https://github.com/google/cc-device-plugin",
-        "stars": 11,
+        "stars": 10,
         "forks": 6,
         "language": "Go",
-        "pushed_at": "2026-12-04T06:17:15Z",
+        "pushed_at": "2026-12-09T12:42:57Z",
         "created_at": "2024-03-07T20:56:02Z"
       },
       {
@@ -30301,7 +30311,7 @@
         "name": "certificate-transparency-go",
         "description": "Auditing for TLS certificates (Go code)",
         "url": "https://github.com/google/certificate-transparency-go",
-        "stars": 1219,
+        "stars": 1220,
         "forks": 335,
         "language": "Go",
         "pushed_at": "2026-12-08T16:25:17Z",
@@ -30674,7 +30684,7 @@
         "stars": 14,
         "forks": 11,
         "language": "Go",
-        "pushed_at": "2026-12-09T00:31:45Z",
+        "pushed_at": "2026-12-10T00:35:33Z",
         "created_at": "2024-11-15T15:19:37Z"
       },
       {
@@ -30724,7 +30734,7 @@
         "stars": 41,
         "forks": 24,
         "language": "Python",
-        "pushed_at": "2026-12-08T14:52:33Z",
+        "pushed_at": "2026-12-09T23:06:04Z",
         "created_at": "2016-07-28T15:27:05Z"
       },
       {
@@ -30841,10 +30851,10 @@
         "name": "closure-compiler",
         "description": "A JavaScript checker and optimizer.",
         "url": "https://github.com/google/closure-compiler",
-        "stars": 7708,
+        "stars": 7709,
         "forks": 1193,
         "language": "JavaScript",
-        "pushed_at": "2026-12-09T06:30:47Z",
+        "pushed_at": "2026-12-10T00:05:44Z",
         "created_at": "2014-04-16T15:30:36Z"
       },
       {
@@ -30871,7 +30881,7 @@
         "name": "closure-library",
         "description": "Google's common JavaScript library",
         "url": "https://github.com/google/closure-library",
-        "stars": 4883,
+        "stars": 4882,
         "forks": 1046,
         "language": "JavaScript",
         "pushed_at": "2024-08-01T20:51:28Z",
@@ -31058,6 +31068,16 @@
         "created_at": "2017-06-01T22:53:40Z"
       },
       {
+        "name": "clover",
+        "description": "Clover: Extensible MLIR Op Constraints",
+        "url": "https://github.com/google/clover",
+        "stars": 1,
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-11-18T04:32:53Z",
+        "created_at": "2026-11-16T17:37:31Z"
+      },
+      {
         "name": "clspv",
         "description": "Clspv is a compiler for OpenCL C to Vulkan compute shaders",
         "url": "https://github.com/google/clspv",
@@ -31111,10 +31131,10 @@
         "name": "clusterfuzz",
         "description": "Scalable fuzzing infrastructure.",
         "url": "https://github.com/google/clusterfuzz",
-        "stars": 5646,
+        "stars": 5645,
         "forks": 641,
         "language": "Python",
-        "pushed_at": "2026-12-09T04:43:07Z",
+        "pushed_at": "2026-12-09T23:01:18Z",
         "created_at": "2019-01-29T00:19:40Z"
       },
       {
@@ -31281,7 +31301,7 @@
         "name": "codesearch",
         "description": "Fast, indexed regexp search over large file trees",
         "url": "https://github.com/google/codesearch",
-        "stars": 4036,
+        "stars": 4037,
         "forks": 403,
         "language": "Go",
         "pushed_at": "2026-08-30T19:49:57Z",
@@ -31352,7 +31372,7 @@
         "description": "Educational computer programming environment using Haskell",
         "url": "https://github.com/google/codeworld",
         "stars": 1274,
-        "forks": 203,
+        "forks": 202,
         "language": "Haskell",
         "pushed_at": "2026-11-13T13:49:35Z",
         "created_at": "2014-06-19T21:56:15Z"
@@ -31371,7 +31391,7 @@
         "name": "coding-competitions-archive",
         "description": "Google Coding Competitions problem archive",
         "url": "https://github.com/google/coding-competitions-archive",
-        "stars": 1393,
+        "stars": 1392,
         "forks": 374,
         "language": "HTML",
         "pushed_at": "2023-07-12T20:25:01Z",
@@ -31461,7 +31481,7 @@
         "name": "CommonLoopUtils",
         "description": "CLU lets you write beautiful training loops in JAX.",
         "url": "https://github.com/google/CommonLoopUtils",
-        "stars": 373,
+        "stars": 372,
         "forks": 35,
         "language": "Jupyter Notebook",
         "pushed_at": "2026-11-27T04:39:38Z",
@@ -31511,8 +31531,8 @@
         "name": "comprehensive-rust",
         "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
         "url": "https://github.com/google/comprehensive-rust",
-        "stars": 33674,
-        "forks": 2119,
+        "stars": 33681,
+        "forks": 2120,
         "language": "Rust",
         "pushed_at": "2026-12-08T16:02:38Z",
         "created_at": "2022-12-21T15:17:24Z"
@@ -31751,10 +31771,10 @@
         "name": "copybara",
         "description": "Copybara: A tool for transforming and moving code between repositories.",
         "url": "https://github.com/google/copybara",
-        "stars": 3968,
+        "stars": 3969,
         "forks": 360,
         "language": "Java",
-        "pushed_at": "2026-12-09T07:43:41Z",
+        "pushed_at": "2026-12-09T20:56:08Z",
         "created_at": "2016-09-08T16:44:40Z"
       },
       {
@@ -32122,7 +32142,7 @@
         "description": "An experimental Clinical Quality Language execution engine for analyzing FHIR healthcare data at scale.",
         "url": "https://github.com/google/cql",
         "stars": 116,
-        "forks": 23,
+        "forks": 24,
         "language": "Go",
         "pushed_at": "2026-08-14T18:44:26Z",
         "created_at": "2024-06-13T16:28:14Z"
@@ -32312,26 +32332,26 @@
         "description": "The Chrome OS Virtual Machine Monitor - Mirror of https://chromium.googlesource.com/crosvm/crosvm/",
         "url": "https://github.com/google/crosvm",
         "stars": 1381,
-        "forks": 193,
+        "forks": 194,
         "language": "Rust",
-        "pushed_at": "2026-12-09T10:09:18Z",
+        "pushed_at": "2026-12-09T22:00:32Z",
         "created_at": "2021-09-13T06:47:51Z"
       },
       {
         "name": "crubit",
         "description": "A bidirectional bindings generator for C++ and Rust.",
         "url": "https://github.com/google/crubit",
-        "stars": 1160,
+        "stars": 1161,
         "forks": 97,
         "language": "C++",
-        "pushed_at": "2026-12-09T08:13:57Z",
+        "pushed_at": "2026-12-10T01:12:12Z",
         "created_at": "2022-03-02T09:13:13Z"
       },
       {
         "name": "crumbles",
         "description": "（无简介）",
         "url": "https://github.com/google/crumbles",
-        "stars": 14,
+        "stars": 13,
         "forks": 4,
         "language": "Java",
         "pushed_at": "2026-12-01T14:17:59Z",
@@ -32594,17 +32614,17 @@
         "stars": 60,
         "forks": 24,
         "language": "Python",
-        "pushed_at": "2026-12-09T03:56:36Z",
+        "pushed_at": "2026-12-09T22:12:52Z",
         "created_at": "2026-07-06T15:51:14Z"
       },
       {
         "name": "dagger",
         "description": "A fast dependency injector for Android and Java.",
         "url": "https://github.com/google/dagger",
-        "stars": 17691,
+        "stars": 17692,
         "forks": 2045,
         "language": "Java",
-        "pushed_at": "2026-12-09T00:57:47Z",
+        "pushed_at": "2026-12-10T00:25:18Z",
         "created_at": "2013-02-01T23:14:14Z"
       },
       {
@@ -32801,17 +32821,17 @@
         "name": "dart_cli_pkg",
         "description": "A set of Grinder tasks that make it easy to release a Dart command-line application",
         "url": "https://github.com/google/dart_cli_pkg",
-        "stars": 63,
+        "stars": 62,
         "forks": 26,
         "language": "Dart",
-        "pushed_at": "2026-12-01T03:54:25Z",
+        "pushed_at": "2026-12-09T21:41:18Z",
         "created_at": "2019-06-03T18:12:57Z"
       },
       {
         "name": "dart_cli_script",
         "description": "（无简介）",
         "url": "https://github.com/google/dart_cli_script",
-        "stars": 28,
+        "stars": 27,
         "forks": 9,
         "language": "Dart",
         "pushed_at": "2026-12-01T12:57:03Z",
@@ -32894,7 +32914,7 @@
         "stars": 1237,
         "forks": 249,
         "language": "C++",
-        "pushed_at": "2026-12-09T09:09:18Z",
+        "pushed_at": "2026-12-10T01:04:34Z",
         "created_at": "2023-10-04T16:54:23Z"
       },
       {
@@ -33061,7 +33081,7 @@
         "name": "deepvariant",
         "description": "DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data.",
         "url": "https://github.com/google/deepvariant",
-        "stars": 3849,
+        "stars": 3848,
         "forks": 814,
         "language": "Python",
         "pushed_at": "2026-12-02T23:05:30Z",
@@ -33191,7 +33211,7 @@
         "name": "desugar_jdk_libs",
         "description": "（无简介）",
         "url": "https://github.com/google/desugar_jdk_libs",
-        "stars": 409,
+        "stars": 408,
         "forks": 35,
         "language": "Java",
         "pushed_at": "2026-12-03T19:27:51Z",
@@ -33294,7 +33314,7 @@
         "stars": 88,
         "forks": 47,
         "language": "Java",
-        "pushed_at": "2026-12-09T10:18:40Z",
+        "pushed_at": "2026-12-10T00:05:07Z",
         "created_at": "2022-04-15T03:00:41Z"
       },
       {
@@ -33461,10 +33481,10 @@
         "name": "differential-privacy",
         "description": "Google's differential privacy libraries.",
         "url": "https://github.com/google/differential-privacy",
-        "stars": 3385,
+        "stars": 3384,
         "forks": 442,
         "language": "Go",
-        "pushed_at": "2026-12-08T20:16:42Z",
+        "pushed_at": "2026-12-09T18:21:30Z",
         "created_at": "2019-09-04T13:04:15Z"
       },
       {
@@ -33574,7 +33594,7 @@
         "stars": 33,
         "forks": 10,
         "language": "Python",
-        "pushed_at": "2026-12-08T14:55:24Z",
+        "pushed_at": "2026-12-09T20:51:13Z",
         "created_at": "2025-08-04T10:59:53Z"
       },
       {
@@ -33584,7 +33604,7 @@
         "stars": 86,
         "forks": 23,
         "language": "C++",
-        "pushed_at": "2026-11-06T16:15:44Z",
+        "pushed_at": "2026-12-09T22:50:52Z",
         "created_at": "2021-03-18T16:00:23Z"
       },
       {
@@ -33721,7 +33741,7 @@
         "name": "dopamine",
         "description": "Dopamine is a research framework for fast prototyping of reinforcement learning algorithms. ",
         "url": "https://github.com/google/dopamine",
-        "stars": 10941,
+        "stars": 10940,
         "forks": 1387,
         "language": "Jupyter Notebook",
         "pushed_at": "2026-11-12T10:32:02Z",
@@ -33781,7 +33801,7 @@
         "name": "doubleml-pipeline",
         "description": "Automated Double Machine Learning (DoubleML + AutoML) pipeline for causal inference — estimate incremental impact, CATE & ROI of promotions, pricing and media.",
         "url": "https://github.com/google/doubleml-pipeline",
-        "stars": 136,
+        "stars": 138,
         "forks": 14,
         "language": "Python",
         "pushed_at": "2026-12-09T00:51:53Z",
@@ -33812,7 +33832,7 @@
         "description": "Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the storage and transmission of 3D graphics.",
         "url": "https://github.com/google/draco",
         "stars": 7583,
-        "forks": 1096,
+        "forks": 1095,
         "language": "C++",
         "pushed_at": "2026-12-02T06:19:08Z",
         "created_at": "2016-12-05T20:14:02Z"
@@ -33974,7 +33994,7 @@
         "stars": 23,
         "forks": 17,
         "language": "Rust",
-        "pushed_at": "2026-12-09T09:53:05Z",
+        "pushed_at": "2026-12-09T13:11:48Z",
         "created_at": "2025-11-21T08:25:39Z"
       },
       {
@@ -34172,9 +34192,9 @@
         "description": ":tea: iOS UI Automation Test Framework",
         "url": "https://github.com/google/EarlGrey",
         "stars": 5705,
-        "forks": 735,
+        "forks": 734,
         "language": "Objective-C",
-        "pushed_at": "2026-12-09T00:48:42Z",
+        "pushed_at": "2026-12-09T23:21:31Z",
         "created_at": "2016-02-04T17:55:29Z"
       },
       {
@@ -34194,7 +34214,7 @@
         "stars": 148,
         "forks": 116,
         "language": "Jsonnet",
-        "pushed_at": "2026-12-09T07:54:42Z",
+        "pushed_at": "2026-12-10T00:15:41Z",
         "created_at": "2022-06-06T17:21:40Z"
       },
       {
@@ -34314,7 +34334,7 @@
         "stars": 101,
         "forks": 21,
         "language": "C++",
-        "pushed_at": "2026-12-08T00:17:09Z",
+        "pushed_at": "2026-12-09T16:46:13Z",
         "created_at": "2025-06-05T21:12:30Z"
       },
       {
@@ -34461,10 +34481,10 @@
         "name": "elephant-goldfish-model",
         "description": "Open-source plugin for designing and reviewing software with agents",
         "url": "https://github.com/google/elephant-goldfish-model",
-        "stars": 26293,
-        "forks": 1950,
+        "stars": 26416,
+        "forks": 1956,
         "language": "Python",
-        "pushed_at": "2026-12-09T07:49:36Z",
+        "pushed_at": "2026-12-09T19:50:06Z",
         "created_at": "2026-09-13T16:31:06Z"
       },
       {
@@ -34671,7 +34691,7 @@
         "name": "eng-practices",
         "description": "Google's Engineering Practices documentation",
         "url": "https://github.com/google/eng-practices",
-        "stars": 23273,
+        "stars": 23272,
         "forks": 2298,
         "language": "未指定",
         "pushed_at": "2024-09-19T05:27:52Z",
@@ -34741,10 +34761,10 @@
         "name": "error-prone",
         "description": "Catch common Java mistakes as compile-time errors",
         "url": "https://github.com/google/error-prone",
-        "stars": 7289,
+        "stars": 7290,
         "forks": 849,
         "language": "Java",
-        "pushed_at": "2026-12-09T03:39:42Z",
+        "pushed_at": "2026-12-09T17:34:06Z",
         "created_at": "2014-08-21T23:26:50Z"
       },
       {
@@ -34801,7 +34821,7 @@
         "name": "eslint-config-google",
         "description": "ESLint shareable config for the Google JavaScript style guide",
         "url": "https://github.com/google/eslint-config-google",
-        "stars": 1767,
+        "stars": 1766,
         "forks": 132,
         "language": "JavaScript",
         "pushed_at": "2025-03-27T23:20:31Z",
@@ -34812,7 +34832,7 @@
         "description": "Open-source blueprint for a governed multi-agent platform on Google Cloud: ADK and A2A agents on Agent Runtime, private MCP tool servers, Agent Gateway, Agent Identity and Agent Registry, optional Model Armor, Apigee token quotas, and per-team chargeback. Terraform/Terragrunt, plus an esmeralda CLI and MCP server.",
         "url": "https://github.com/google/esmeralda",
         "stars": 38,
-        "forks": 26,
+        "forks": 28,
         "language": "Python",
         "pushed_at": "2026-12-08T14:01:03Z",
         "created_at": "2026-05-15T14:58:35Z"
@@ -34834,7 +34854,7 @@
         "stars": 262,
         "forks": 47,
         "language": "Python",
-        "pushed_at": "2026-12-08T20:48:38Z",
+        "pushed_at": "2026-12-09T22:43:02Z",
         "created_at": "2021-10-05T15:23:22Z"
       },
       {
@@ -34962,7 +34982,7 @@
         "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media",
         "url": "https://github.com/google/ExoPlayer",
         "stars": 21932,
-        "forks": 5968,
+        "forks": 5967,
         "language": "Java",
         "pushed_at": "2025-12-23T16:39:03Z",
         "created_at": "2014-06-13T21:19:18Z"
@@ -35284,14 +35304,14 @@
         "stars": 367,
         "forks": 109,
         "language": "Python",
-        "pushed_at": "2026-12-08T17:24:44Z",
+        "pushed_at": "2026-12-09T11:02:14Z",
         "created_at": "2017-11-10T19:13:38Z"
       },
       {
         "name": "fhir",
         "description": "FHIR Protocol Buffers",
         "url": "https://github.com/google/fhir",
-        "stars": 965,
+        "stars": 964,
         "forks": 208,
         "language": "C++",
         "pushed_at": "2026-12-04T18:11:59Z",
@@ -35371,10 +35391,10 @@
         "name": "filament",
         "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
         "url": "https://github.com/google/filament",
-        "stars": 20856,
+        "stars": 20858,
         "forks": 2331,
         "language": "C++",
-        "pushed_at": "2026-12-09T06:34:57Z",
+        "pushed_at": "2026-12-09T23:47:23Z",
         "created_at": "2018-08-03T17:26:00Z"
       },
       {
@@ -35384,7 +35404,7 @@
         "stars": 5,
         "forks": 7,
         "language": "Wolfram Language",
-        "pushed_at": "2026-12-09T07:33:15Z",
+        "pushed_at": "2026-12-10T01:07:33Z",
         "created_at": "2024-09-26T16:21:28Z"
       },
       {
@@ -35441,7 +35461,7 @@
         "name": "filonov",
         "description": "AI Creative Concept Analysis",
         "url": "https://github.com/google/filonov",
-        "stars": 32,
+        "stars": 31,
         "forks": 6,
         "language": "Python",
         "pushed_at": "2026-12-08T10:43:49Z",
@@ -35491,8 +35511,8 @@
         "name": "flatbuffers",
         "description": "FlatBuffers: Memory Efficient Serialization Library",
         "url": "https://github.com/google/flatbuffers",
-        "stars": 26684,
-        "forks": 3768,
+        "stars": 26685,
+        "forks": 3767,
         "language": "C++",
         "pushed_at": "2026-12-08T13:44:41Z",
         "created_at": "2014-05-19T18:33:01Z"
@@ -35512,9 +35532,9 @@
         "description": "Flax is a neural network library for JAX that is designed for flexibility.",
         "url": "https://github.com/google/flax",
         "stars": 7380,
-        "forks": 862,
+        "forks": 861,
         "language": "Jupyter Notebook",
-        "pushed_at": "2026-12-09T02:28:40Z",
+        "pushed_at": "2026-12-10T01:10:57Z",
         "created_at": "2020-01-10T09:48:37Z"
       },
       {
@@ -35561,7 +35581,7 @@
         "name": "fleetspeak",
         "description": "（无简介）",
         "url": "https://github.com/google/fleetspeak",
-        "stars": 158,
+        "stars": 156,
         "forks": 35,
         "language": "Go",
         "pushed_at": "2026-12-08T14:08:56Z",
@@ -35621,7 +35641,7 @@
         "name": "flint-vision-engine",
         "description": "（无简介）",
         "url": "https://github.com/google/flint-vision-engine",
-        "stars": 4,
+        "stars": 5,
         "forks": 1,
         "language": "Python",
         "pushed_at": "2026-10-02T15:48:04Z",
@@ -35851,10 +35871,10 @@
         "name": "fonts",
         "description": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts",
         "url": "https://github.com/google/fonts",
-        "stars": 20872,
-        "forks": 2983,
+        "stars": 20878,
+        "forks": 2982,
         "language": "HTML",
-        "pushed_at": "2026-12-09T00:43:26Z",
+        "pushed_at": "2026-12-10T00:47:22Z",
         "created_at": "2015-02-11T23:34:54Z"
       },
       {
@@ -35891,8 +35911,8 @@
         "name": "forma",
         "description": "An efficient vector-graphics renderer",
         "url": "https://github.com/google/forma",
-        "stars": 2668,
-        "forks": 59,
+        "stars": 2677,
+        "forks": 61,
         "language": "Rust",
         "pushed_at": "2023-05-16T14:42:30Z",
         "created_at": "2022-11-17T14:21:47Z"
@@ -35914,7 +35934,7 @@
         "stars": 5,
         "forks": 3,
         "language": "C++",
-        "pushed_at": "2025-11-18T12:10:24Z",
+        "pushed_at": "2026-12-09T17:24:05Z",
         "created_at": "2024-03-07T12:44:55Z"
       },
       {
@@ -36224,7 +36244,7 @@
         "stars": 1080,
         "forks": 142,
         "language": "C++",
-        "pushed_at": "2026-12-09T04:08:57Z",
+        "pushed_at": "2026-12-10T01:14:09Z",
         "created_at": "2022-08-10T20:54:25Z"
       },
       {
@@ -36531,7 +36551,7 @@
         "name": "gemini-math",
         "description": "（无简介）",
         "url": "https://github.com/google/gemini-math",
-        "stars": 11,
+        "stars": 12,
         "forks": 0,
         "language": "Lean",
         "pushed_at": "2026-12-07T16:54:03Z",
@@ -36574,14 +36594,14 @@
         "stars": 7103,
         "forks": 680,
         "language": "C++",
-        "pushed_at": "2026-12-08T20:13:21Z",
+        "pushed_at": "2026-12-09T17:35:53Z",
         "created_at": "2024-02-13T04:36:03Z"
       },
       {
         "name": "gemma_pytorch",
         "description": "The official PyTorch implementation of Google's Gemma models",
         "url": "https://github.com/google/gemma_pytorch",
-        "stars": 5709,
+        "stars": 5708,
         "forks": 602,
         "language": "Python",
         "pushed_at": "2025-05-30T20:45:51Z",
@@ -36592,7 +36612,7 @@
         "description": "Low-precision matrix multiplication",
         "url": "https://github.com/google/gemmlowp",
         "stars": 1846,
-        "forks": 462,
+        "forks": 463,
         "language": "C++",
         "pushed_at": "2024-01-29T14:40:32Z",
         "created_at": "2015-07-06T21:15:00Z"
@@ -36612,7 +36632,7 @@
         "description": "This repository is deprecated and will be archived",
         "url": "https://github.com/google/generative-ai-docs",
         "stars": 2261,
-        "forks": 734,
+        "forks": 735,
         "language": "Jupyter Notebook",
         "pushed_at": "2026-01-26T04:11:38Z",
         "created_at": "2023-04-06T05:20:25Z"
@@ -36914,14 +36934,14 @@
         "stars": 2161,
         "forks": 128,
         "language": "Python",
-        "pushed_at": "2026-12-05T00:15:11Z",
+        "pushed_at": "2026-12-09T18:28:55Z",
         "created_at": "2018-06-27T20:21:12Z"
       },
       {
         "name": "ginger",
         "description": "（无简介）",
         "url": "https://github.com/google/ginger",
-        "stars": 24,
+        "stars": 25,
         "forks": 5,
         "language": "C++",
         "pushed_at": "2026-12-04T14:29:16Z",
@@ -36951,7 +36971,7 @@
         "name": "git-appraise",
         "description": "Distributed code review system for Git repos",
         "url": "https://github.com/google/git-appraise",
-        "stars": 5331,
+        "stars": 5332,
         "forks": 150,
         "language": "Go",
         "pushed_at": "2023-08-12T01:06:27Z",
@@ -37411,10 +37431,10 @@
         "name": "GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "url": "https://github.com/google/GNM",
-        "stars": 1678,
+        "stars": 1679,
         "forks": 186,
         "language": "Python",
-        "pushed_at": "2026-12-09T10:01:19Z",
+        "pushed_at": "2026-12-09T22:04:20Z",
         "created_at": "2026-03-23T14:54:38Z"
       },
       {
@@ -37454,7 +37474,7 @@
         "stars": 20,
         "forks": 12,
         "language": "Go",
-        "pushed_at": "2026-12-08T02:17:08Z",
+        "pushed_at": "2026-12-09T17:49:27Z",
         "created_at": "2022-04-21T21:08:15Z"
       },
       {
@@ -37471,7 +37491,7 @@
         "name": "go-attestation",
         "description": "Libraries to abstract aspects of working with TPMs for the purposes of attestation",
         "url": "https://github.com/google/go-attestation",
-        "stars": 453,
+        "stars": 454,
         "forks": 121,
         "language": "Go",
         "pushed_at": "2026-12-03T22:08:04Z",
@@ -37541,8 +37561,8 @@
         "name": "go-containerregistry",
         "description": "Go library and CLIs for working with container registries",
         "url": "https://github.com/google/go-containerregistry",
-        "stars": 4168,
-        "forks": 730,
+        "stars": 4170,
+        "forks": 729,
         "language": "Go",
         "pushed_at": "2026-12-09T02:35:20Z",
         "created_at": "2018-03-14T18:02:49Z"
@@ -37571,10 +37591,10 @@
         "name": "go-eventlog",
         "description": "Go packages providing ways to parse, replay, and extract information from various attestation-related event logs",
         "url": "https://github.com/google/go-eventlog",
-        "stars": 28,
+        "stars": 27,
         "forks": 16,
         "language": "Go",
-        "pushed_at": "2026-12-09T01:50:21Z",
+        "pushed_at": "2026-12-09T21:34:47Z",
         "created_at": "2024-08-27T17:51:48Z"
       },
       {
@@ -37591,10 +37611,10 @@
         "name": "go-github",
         "description": "Go library for accessing the GitHub v3 API",
         "url": "https://github.com/google/go-github",
-        "stars": 11356,
+        "stars": 11358,
         "forks": 2580,
         "language": "Go",
-        "pushed_at": "2026-12-07T15:11:31Z",
+        "pushed_at": "2026-12-09T14:13:45Z",
         "created_at": "2013-05-24T16:42:58Z"
       },
       {
@@ -37622,7 +37642,7 @@
         "description": "（无简介）",
         "url": "https://github.com/google/go-jsonnet",
         "stars": 1863,
-        "forks": 270,
+        "forks": 271,
         "language": "Go",
         "pushed_at": "2026-07-10T18:14:25Z",
         "created_at": "2016-02-19T01:07:55Z"
@@ -37771,7 +37791,7 @@
         "name": "go-replayers",
         "description": "（无简介）",
         "url": "https://github.com/google/go-replayers",
-        "stars": 443,
+        "stars": 444,
         "forks": 43,
         "language": "Go",
         "pushed_at": "2026-09-10T21:55:32Z",
@@ -37832,7 +37852,7 @@
         "description": "go-tdx-guest offers a library to wrap the /dev/tdx-guest device in Linux, as well as a library for attestation verification of fundamental components of an attestation quote.",
         "url": "https://github.com/google/go-tdx-guest",
         "stars": 102,
-        "forks": 52,
+        "forks": 53,
         "language": "Go",
         "pushed_at": "2026-12-03T05:27:01Z",
         "created_at": "2023-06-23T07:39:10Z"
@@ -37841,7 +37861,7 @@
         "name": "go-testgen",
         "description": "（无简介）",
         "url": "https://github.com/google/go-testgen",
-        "stars": 3,
+        "stars": 4,
         "forks": 1,
         "language": "Go",
         "pushed_at": "2026-04-22T00:30:41Z",
@@ -37874,7 +37894,7 @@
         "stars": 313,
         "forks": 125,
         "language": "C",
-        "pushed_at": "2026-12-07T19:02:42Z",
+        "pushed_at": "2026-12-09T23:20:44Z",
         "created_at": "2018-12-16T07:10:09Z"
       },
       {
@@ -38052,9 +38072,9 @@
         "description": "gonids is a library to parse IDS rules, with a focus primarily on Suricata rule compatibility. There is a discussion forum available that you can join on Google Groups: https://groups.google.com/forum/#!topic/gonids/",
         "url": "https://github.com/google/gonids",
         "stars": 199,
-        "forks": 55,
+        "forks": 56,
         "language": "Go",
-        "pushed_at": "2026-12-02T02:33:38Z",
+        "pushed_at": "2026-12-10T01:10:22Z",
         "created_at": "2016-11-17T19:50:26Z"
       },
       {
@@ -38064,7 +38084,7 @@
         "stars": 102,
         "forks": 55,
         "language": "Go",
-        "pushed_at": "2026-12-04T15:23:52Z",
+        "pushed_at": "2026-12-09T19:20:28Z",
         "created_at": "2016-03-01T18:14:21Z"
       },
       {
@@ -38081,7 +38101,7 @@
         "name": "google-api-java-client-samples",
         "description": "（无简介）",
         "url": "https://github.com/google/google-api-java-client-samples",
-        "stars": 739,
+        "stars": 738,
         "forks": 999,
         "language": "Java",
         "pushed_at": "2020-11-11T02:01:37Z",
@@ -38091,7 +38111,7 @@
         "name": "google-api-javascript-client",
         "description": "Google APIs Client Library for browser JavaScript, aka gapi.",
         "url": "https://github.com/google/google-api-javascript-client",
-        "stars": 3536,
+        "stars": 3535,
         "forks": 1180,
         "language": "CSS",
         "pushed_at": "2024-08-23T19:41:51Z",
@@ -38141,7 +38161,7 @@
         "name": "google-authenticator",
         "description": "Open source version of Google Authenticator (except the Android app)",
         "url": "https://github.com/google/google-authenticator",
-        "stars": 5357,
+        "stars": 5355,
         "forks": 1001,
         "language": "Java",
         "pushed_at": "2020-09-28T13:57:17Z",
@@ -38151,7 +38171,7 @@
         "name": "google-authenticator-android",
         "description": "Open source fork of the Google Authenticator Android app",
         "url": "https://github.com/google/google-authenticator-android",
-        "stars": 1671,
+        "stars": 1669,
         "forks": 483,
         "language": "Java",
         "pushed_at": "2020-06-09T13:34:39Z",
@@ -38161,7 +38181,7 @@
         "name": "google-authenticator-libpam",
         "description": "Google Authenticator PAM module",
         "url": "https://github.com/google/google-authenticator-libpam",
-        "stars": 2020,
+        "stars": 2019,
         "forks": 301,
         "language": "C",
         "pushed_at": "2026-02-27T13:47:34Z",
@@ -38181,7 +38201,7 @@
         "name": "google-ctf",
         "description": "Google CTF",
         "url": "https://github.com/google/google-ctf",
-        "stars": 5067,
+        "stars": 5066,
         "forks": 601,
         "language": "Python",
         "pushed_at": "2026-11-16T14:05:49Z",
@@ -38261,10 +38281,10 @@
         "name": "google-java-format",
         "description": "Reformats Java source code to comply with Google Java Style.",
         "url": "https://github.com/google/google-java-format",
-        "stars": 6240,
+        "stars": 6239,
         "forks": 948,
         "language": "Java",
-        "pushed_at": "2026-12-08T12:10:43Z",
+        "pushed_at": "2026-12-09T14:20:36Z",
         "created_at": "2015-05-11T20:38:28Z"
       },
       {
@@ -38314,17 +38334,17 @@
         "stars": 1,
         "forks": 7,
         "language": "Go",
-        "pushed_at": "2026-11-25T13:37:29Z",
+        "pushed_at": "2026-12-09T14:11:00Z",
         "created_at": "2026-07-15T12:39:56Z"
       },
       {
         "name": "google-toolbox-for-mac",
         "description": "Google Toolbox for Mac",
         "url": "https://github.com/google/google-toolbox-for-mac",
-        "stars": 1232,
+        "stars": 1229,
         "forks": 281,
         "language": "Objective-C",
-        "pushed_at": "2026-12-07T17:16:54Z",
+        "pushed_at": "2026-12-09T22:20:02Z",
         "created_at": "2015-04-21T21:43:36Z"
       },
       {
@@ -38371,7 +38391,7 @@
         "name": "google.github.io",
         "description": "（无简介）",
         "url": "https://github.com/google/google.github.io",
-        "stars": 619,
+        "stars": 620,
         "forks": 76,
         "language": "HTML",
         "pushed_at": "2025-09-30T16:09:41Z",
@@ -38431,7 +38451,7 @@
         "name": "googlemock",
         "description": "Google Mock",
         "url": "https://github.com/google/googlemock",
-        "stars": 432,
+        "stars": 431,
         "forks": 197,
         "language": "未指定",
         "pushed_at": "2019-07-17T16:18:01Z",
@@ -38441,10 +38461,10 @@
         "name": "GoogleSignIn-iOS",
         "description": "Enables iOS and macOS apps to sign in with Google.",
         "url": "https://github.com/google/GoogleSignIn-iOS",
-        "stars": 766,
-        "forks": 292,
+        "stars": 765,
+        "forks": 293,
         "language": "Objective-C",
-        "pushed_at": "2026-12-08T23:28:23Z",
+        "pushed_at": "2026-12-10T00:40:22Z",
         "created_at": "2021-03-24T17:01:02Z"
       },
       {
@@ -38461,7 +38481,7 @@
         "name": "googlesql",
         "description": "GoogleSQL(formerly ZetaSQL) - Analyzer Framework for SQL",
         "url": "https://github.com/google/googlesql",
-        "stars": 2648,
+        "stars": 2647,
         "forks": 262,
         "language": "C++",
         "pushed_at": "2026-12-01T20:44:50Z",
@@ -38481,10 +38501,10 @@
         "name": "googletest",
         "description": "GoogleTest - Google Testing and Mocking Framework",
         "url": "https://github.com/google/googletest",
-        "stars": 39852,
-        "forks": 11031,
+        "stars": 39853,
+        "forks": 11032,
         "language": "C++",
-        "pushed_at": "2026-12-08T20:10:12Z",
+        "pushed_at": "2026-12-09T20:41:35Z",
         "created_at": "2015-07-28T15:07:53Z"
       },
       {
@@ -38494,7 +38514,7 @@
         "stars": 444,
         "forks": 39,
         "language": "Rust",
-        "pushed_at": "2026-12-08T18:33:05Z",
+        "pushed_at": "2026-12-09T12:26:50Z",
         "created_at": "2022-10-21T14:20:24Z"
       },
       {
@@ -38511,7 +38531,7 @@
         "name": "GoogleUtilities",
         "description": "（无简介）",
         "url": "https://github.com/google/GoogleUtilities",
-        "stars": 136,
+        "stars": 135,
         "forks": 86,
         "language": "Objective-C",
         "pushed_at": "2026-12-03T19:11:02Z",
@@ -38524,14 +38544,14 @@
         "stars": 40,
         "forks": 10,
         "language": "Go",
-        "pushed_at": "2026-12-09T10:20:09Z",
+        "pushed_at": "2026-12-09T17:31:52Z",
         "created_at": "2026-01-13T17:21:33Z"
       },
       {
         "name": "gopacket",
         "description": "Provides packet processing capabilities for Go",
         "url": "https://github.com/google/gopacket",
-        "stars": 6798,
+        "stars": 6797,
         "forks": 1157,
         "language": "Go",
         "pushed_at": "2025-03-19T23:47:36Z",
@@ -38541,7 +38561,7 @@
         "name": "gops",
         "description": "A tool to list and diagnose Go processes currently running on your system",
         "url": "https://github.com/google/gops",
-        "stars": 7026,
+        "stars": 7027,
         "forks": 334,
         "language": "Go",
         "pushed_at": "2026-07-16T20:32:38Z",
@@ -38691,10 +38711,10 @@
         "name": "grain",
         "description": "Library for reading and processing ML training data.",
         "url": "https://github.com/google/grain",
-        "stars": 820,
+        "stars": 821,
         "forks": 101,
         "language": "Python",
-        "pushed_at": "2026-12-09T08:38:28Z",
+        "pushed_at": "2026-12-09T19:11:28Z",
         "created_at": "2022-08-05T08:29:51Z"
       },
       {
@@ -38814,7 +38834,7 @@
         "stars": 256,
         "forks": 116,
         "language": "TypeScript",
-        "pushed_at": "2026-12-08T23:36:44Z",
+        "pushed_at": "2026-12-09T23:36:15Z",
         "created_at": "2018-04-25T15:33:26Z"
       },
       {
@@ -38931,7 +38951,7 @@
         "name": "gsocguides",
         "description": "Google Summer of Code Mentor and Student Guides",
         "url": "https://github.com/google/gsocguides",
-        "stars": 542,
+        "stars": 543,
         "forks": 213,
         "language": "CSS",
         "pushed_at": "2026-12-09T06:01:01Z",
@@ -38941,8 +38961,8 @@
         "name": "gson",
         "description": "A Java serialization/deserialization library to convert Java Objects into JSON and back",
         "url": "https://github.com/google/gson",
-        "stars": 24239,
-        "forks": 4567,
+        "stars": 24238,
+        "forks": 4570,
         "language": "Java",
         "pushed_at": "2026-12-08T18:29:22Z",
         "created_at": "2015-03-19T18:21:20Z"
@@ -39031,7 +39051,7 @@
         "name": "gtm-session-fetcher",
         "description": " Google Toolbox for Mac - Session Fetcher",
         "url": "https://github.com/google/gtm-session-fetcher",
-        "stars": 293,
+        "stars": 292,
         "forks": 201,
         "language": "Objective-C",
         "pushed_at": "2026-12-07T17:01:05Z",
@@ -39081,10 +39101,10 @@
         "name": "guava",
         "description": "Google core libraries for Java",
         "url": "https://github.com/google/guava",
-        "stars": 51926,
-        "forks": 11260,
+        "stars": 51925,
+        "forks": 11259,
         "language": "Java",
-        "pushed_at": "2026-12-08T23:50:54Z",
+        "pushed_at": "2026-12-09T23:54:46Z",
         "created_at": "2014-05-29T16:23:17Z"
       },
       {
@@ -39111,7 +39131,7 @@
         "name": "guetzli",
         "description": "Perceptual JPEG encoder",
         "url": "https://github.com/google/guetzli",
-        "stars": 12876,
+        "stars": 12877,
         "forks": 991,
         "language": "C++",
         "pushed_at": "2023-04-22T19:41:10Z",
@@ -39121,7 +39141,7 @@
         "name": "guice",
         "description": "Guice (pronounced 'juice') is a lightweight dependency injection framework for Java 11 and above, brought to you by Google.",
         "url": "https://github.com/google/guice",
-        "stars": 12740,
+        "stars": 12739,
         "forks": 1680,
         "language": "Java",
         "pushed_at": "2026-12-01T18:01:49Z",
@@ -39224,7 +39244,7 @@
         "stars": 337,
         "forks": 14,
         "language": "C++",
-        "pushed_at": "2026-11-16T10:05:52Z",
+        "pushed_at": "2026-12-09T16:04:45Z",
         "created_at": "2024-05-28T21:13:43Z"
       },
       {
@@ -39494,7 +39514,7 @@
         "stars": 93,
         "forks": 12,
         "language": "C++",
-        "pushed_at": "2026-12-09T09:41:38Z",
+        "pushed_at": "2026-12-09T22:14:45Z",
         "created_at": "2026-06-07T17:47:38Z"
       },
       {
@@ -39531,10 +39551,10 @@
         "name": "heir",
         "description": "The compiler for homomorphic encryption",
         "url": "https://github.com/google/heir",
-        "stars": 958,
-        "forks": 187,
+        "stars": 959,
+        "forks": 186,
         "language": "MLIR",
-        "pushed_at": "2026-12-09T04:37:57Z",
+        "pushed_at": "2026-12-09T18:32:25Z",
         "created_at": "2023-04-17T21:14:13Z"
       },
       {
@@ -39621,10 +39641,10 @@
         "name": "highway",
         "description": "Performance-portable, length-agnostic SIMD with runtime dispatch",
         "url": "https://github.com/google/highway",
-        "stars": 6018,
-        "forks": 509,
+        "stars": 6023,
+        "forks": 510,
         "language": "C++",
-        "pushed_at": "2026-12-09T10:19:02Z",
+        "pushed_at": "2026-12-09T11:06:01Z",
         "created_at": "2019-09-06T12:41:23Z"
       },
       {
@@ -39681,7 +39701,7 @@
         "name": "honggfuzz",
         "description": "Security oriented software fuzzer. Supports evolutionary, feedback-driven fuzzing based on code coverage (SW and HW based)",
         "url": "https://github.com/google/honggfuzz",
-        "stars": 3419,
+        "stars": 3420,
         "forks": 546,
         "language": "C",
         "pushed_at": "2026-09-25T16:46:26Z",
@@ -39714,7 +39734,7 @@
         "stars": 707,
         "forks": 126,
         "language": "Kotlin",
-        "pushed_at": "2026-12-09T03:27:34Z",
+        "pushed_at": "2026-12-09T14:17:06Z",
         "created_at": "2022-01-24T17:27:16Z"
       },
       {
@@ -40491,10 +40511,10 @@
         "name": "ink",
         "description": "Google Ink",
         "url": "https://github.com/google/ink",
-        "stars": 112,
+        "stars": 111,
         "forks": 28,
         "language": "C++",
-        "pushed_at": "2026-12-09T00:31:25Z",
+        "pushed_at": "2026-12-10T01:00:55Z",
         "created_at": "2019-01-02T16:04:39Z"
       },
       {
@@ -40504,7 +40524,7 @@
         "stars": 150,
         "forks": 24,
         "language": "C++",
-        "pushed_at": "2026-12-02T20:57:30Z",
+        "pushed_at": "2026-12-09T22:21:38Z",
         "created_at": "2021-11-30T20:23:43Z"
       },
       {
@@ -40732,7 +40752,7 @@
         "description": "A DevTools proxy (Chrome Remote Debugging Protocol) for iOS devices (Safari Remote Web Inspector).",
         "url": "https://github.com/google/ios-webkit-debug-proxy",
         "stars": 6217,
-        "forks": 483,
+        "forks": 484,
         "language": "C",
         "pushed_at": "2026-11-11T00:00:56Z",
         "created_at": "2013-02-12T19:08:19Z"
@@ -40741,7 +40761,7 @@
         "name": "iosched",
         "description": "The Google I/O Android App",
         "url": "https://github.com/google/iosched",
-        "stars": 21614,
+        "stars": 21613,
         "forks": 6040,
         "language": "Kotlin",
         "pushed_at": "2023-01-05T18:35:51Z",
@@ -40821,7 +40841,7 @@
         "name": "iso-c-chaining",
         "description": "（无简介）",
         "url": "https://github.com/google/iso-c-chaining",
-        "stars": 19,
+        "stars": 20,
         "forks": 2,
         "language": "C",
         "pushed_at": "2026-11-19T21:14:55Z",
@@ -40841,8 +40861,8 @@
         "name": "it-cert-automation-practice",
         "description": "Google IT Automation with Python Professional Certificate - Practice files",
         "url": "https://github.com/google/it-cert-automation-practice",
-        "stars": 1047,
-        "forks": 46859,
+        "stars": 1046,
+        "forks": 46858,
         "language": "Python",
         "pushed_at": "2024-08-21T14:58:21Z",
         "created_at": "2019-12-17T19:04:12Z"
@@ -40874,7 +40894,7 @@
         "stars": 1384,
         "forks": 166,
         "language": "Java",
-        "pushed_at": "2026-12-09T06:49:55Z",
+        "pushed_at": "2026-12-10T01:02:52Z",
         "created_at": "2017-06-20T09:53:52Z"
       },
       {
@@ -41124,7 +41144,7 @@
         "stars": 354,
         "forks": 86,
         "language": "Kotlin",
-        "pushed_at": "2026-12-09T02:45:44Z",
+        "pushed_at": "2026-12-10T00:48:37Z",
         "created_at": "2023-01-19T23:20:10Z"
       },
       {
@@ -41171,8 +41191,8 @@
         "name": "jpegli",
         "description": "（无简介）",
         "url": "https://github.com/google/jpegli",
-        "stars": 433,
-        "forks": 71,
+        "stars": 434,
+        "forks": 72,
         "language": "C++",
         "pushed_at": "2026-11-18T15:01:47Z",
         "created_at": "2024-05-29T06:02:51Z"
@@ -41254,7 +41274,7 @@
         "stars": 695,
         "forks": 39,
         "language": "C++",
-        "pushed_at": "2026-12-09T06:27:31Z",
+        "pushed_at": "2026-12-10T00:39:36Z",
         "created_at": "2024-05-04T07:02:03Z"
       },
       {
@@ -41424,7 +41444,7 @@
         "stars": 408,
         "forks": 43,
         "language": "Go",
-        "pushed_at": "2026-12-08T20:06:06Z",
+        "pushed_at": "2026-12-10T00:39:30Z",
         "created_at": "2023-02-23T15:47:45Z"
       },
       {
@@ -41611,7 +41631,7 @@
         "name": "knative-gcp",
         "description": "GCP event implementations to use with Knative Eventing.",
         "url": "https://github.com/google/knative-gcp",
-        "stars": 161,
+        "stars": 159,
         "forks": 74,
         "language": "Go",
         "pushed_at": "2022-04-11T16:53:29Z",
@@ -41644,7 +41664,7 @@
         "stars": 36,
         "forks": 21,
         "language": "C++",
-        "pushed_at": "2026-12-09T08:31:57Z",
+        "pushed_at": "2026-12-09T14:29:17Z",
         "created_at": "2024-05-07T11:31:53Z"
       },
       {
@@ -41704,7 +41724,7 @@
         "stars": 3481,
         "forks": 435,
         "language": "Kotlin",
-        "pushed_at": "2026-12-09T10:05:03Z",
+        "pushed_at": "2026-12-09T14:15:54Z",
         "created_at": "2020-09-22T18:59:42Z"
       },
       {
@@ -41791,8 +41811,8 @@
         "name": "langextract",
         "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
         "url": "https://github.com/google/langextract",
-        "stars": 39532,
-        "forks": 2788,
+        "stars": 39541,
+        "forks": 2789,
         "language": "Python",
         "pushed_at": "2026-12-07T22:06:46Z",
         "created_at": "2025-07-08T20:46:06Z"
@@ -41804,7 +41824,7 @@
         "stars": 922,
         "forks": 87,
         "language": "Python",
-        "pushed_at": "2026-12-03T19:43:51Z",
+        "pushed_at": "2026-12-09T20:29:20Z",
         "created_at": "2023-08-29T17:58:47Z"
       },
       {
@@ -41928,6 +41948,16 @@
         "created_at": "2014-09-19T21:22:55Z"
       },
       {
+        "name": "lean-virtio",
+        "description": "An Executable Formal Specification of VIRTIO 1.4 in Lean 4",
+        "url": "https://github.com/google/lean-virtio",
+        "stars": 1,
+        "forks": 0,
+        "language": "Lean",
+        "pushed_at": "2026-12-09T16:07:45Z",
+        "created_at": "2026-11-18T19:02:03Z"
+      },
+      {
         "name": "learn-oss-with-google",
         "description": "In this repo, we share code samples from \"Learn Kubernetes with Google\" video series. This repo may expand with series on other projects in the future!",
         "url": "https://github.com/google/learn-oss-with-google",
@@ -41981,7 +42011,7 @@
         "name": "leveldb",
         "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.",
         "url": "https://github.com/google/leveldb",
-        "stars": 39612,
+        "stars": 39613,
         "forks": 8251,
         "language": "C++",
         "pushed_at": "2026-11-12T20:07:07Z",
@@ -42054,7 +42084,7 @@
         "stars": 22,
         "forks": 38,
         "language": "C",
-        "pushed_at": "2026-11-24T01:04:32Z",
+        "pushed_at": "2026-12-09T18:40:00Z",
         "created_at": "2022-06-13T15:13:16Z"
       },
       {
@@ -42071,7 +42101,7 @@
         "name": "liblc3",
         "description": "（无简介）",
         "url": "https://github.com/google/liblc3",
-        "stars": 267,
+        "stars": 266,
         "forks": 100,
         "language": "C",
         "pushed_at": "2026-10-23T09:32:05Z",
@@ -42121,7 +42151,7 @@
         "name": "libphonenumber",
         "description": "Google's common Java, C++ and JavaScript library for parsing, formatting, and validating international phone numbers.",
         "url": "https://github.com/google/libphonenumber",
-        "stars": 18399,
+        "stars": 18398,
         "forks": 2200,
         "language": "C++",
         "pushed_at": "2026-12-04T12:02:13Z",
@@ -42234,7 +42264,7 @@
         "stars": 366,
         "forks": 85,
         "language": "C++",
-        "pushed_at": "2026-12-09T05:37:20Z",
+        "pushed_at": "2026-12-09T18:34:32Z",
         "created_at": "2023-07-20T21:57:14Z"
       },
       {
@@ -42514,7 +42544,7 @@
         "stars": 563,
         "forks": 52,
         "language": "C++",
-        "pushed_at": "2026-12-09T09:12:33Z",
+        "pushed_at": "2026-12-09T20:56:09Z",
         "created_at": "2019-09-09T17:16:49Z"
       },
       {
@@ -42531,7 +42561,7 @@
         "name": "lmeval",
         "description": "（无简介）",
         "url": "https://github.com/google/lmeval",
-        "stars": 240,
+        "stars": 241,
         "forks": 26,
         "language": "Python",
         "pushed_at": "2025-11-27T14:06:06Z",
@@ -42711,7 +42741,7 @@
         "name": "lyra",
         "description": "A Very Low-Bitrate Codec for Speech Compression",
         "url": "https://github.com/google/lyra",
-        "stars": 3987,
+        "stars": 3990,
         "forks": 372,
         "language": "C++",
         "pushed_at": "2024-08-20T04:55:24Z",
@@ -42851,10 +42881,10 @@
         "name": "magika",
         "description": "Fast and accurate AI powered file content types detection ",
         "url": "https://github.com/google/magika",
-        "stars": 18915,
-        "forks": 1193,
+        "stars": 18916,
+        "forks": 1192,
         "language": "Rust",
-        "pushed_at": "2026-12-04T15:30:09Z",
+        "pushed_at": "2026-12-09T15:52:47Z",
         "created_at": "2023-08-22T09:36:55Z"
       },
       {
@@ -43011,7 +43041,7 @@
         "name": "mangle",
         "description": "（无简介）",
         "url": "https://github.com/google/mangle",
-        "stars": 3007,
+        "stars": 3008,
         "forks": 159,
         "language": "Go",
         "pushed_at": "2026-11-04T07:22:26Z",
@@ -43031,8 +43061,8 @@
         "name": "mantis",
         "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
         "url": "https://github.com/google/mantis",
-        "stars": 2962,
-        "forks": 264,
+        "stars": 2966,
+        "forks": 265,
         "language": "Python",
         "pushed_at": "2026-12-07T22:54:50Z",
         "created_at": "2026-06-15T20:58:00Z"
@@ -43111,8 +43141,8 @@
         "name": "material-design-icons",
         "description": "Material Design icons by Google (Material Symbols)",
         "url": "https://github.com/google/material-design-icons",
-        "stars": 54462,
-        "forks": 9755,
+        "stars": 54467,
+        "forks": 9752,
         "language": "未指定",
         "pushed_at": "2026-10-23T02:18:57Z",
         "created_at": "2014-10-08T18:01:28Z"
@@ -43121,8 +43151,8 @@
         "name": "material-design-lite",
         "description": "Material Design Components in HTML/CSS/JS",
         "url": "https://github.com/google/material-design-lite",
-        "stars": 32194,
-        "forks": 4871,
+        "stars": 32193,
+        "forks": 4869,
         "language": "HTML",
         "pushed_at": "2026-05-03T01:41:50Z",
         "created_at": "2015-01-14T22:01:33Z"
@@ -43201,7 +43231,7 @@
         "name": "mcp",
         "description": "Google 💚 MCP",
         "url": "https://github.com/google/mcp",
-        "stars": 4765,
+        "stars": 4764,
         "forks": 554,
         "language": "未指定",
         "pushed_at": "2026-08-17T19:46:40Z",
@@ -43214,7 +43244,7 @@
         "stars": 554,
         "forks": 158,
         "language": "Python",
-        "pushed_at": "2026-12-04T05:16:23Z",
+        "pushed_at": "2026-12-09T19:07:29Z",
         "created_at": "2025-04-02T16:14:35Z"
       },
       {
@@ -43234,7 +43264,7 @@
         "stars": 229,
         "forks": 57,
         "language": "Rust",
-        "pushed_at": "2026-12-08T17:01:18Z",
+        "pushed_at": "2026-12-09T19:11:52Z",
         "created_at": "2023-03-21T15:57:18Z"
       },
       {
@@ -43374,7 +43404,7 @@
         "stars": 1630,
         "forks": 323,
         "language": "Python",
-        "pushed_at": "2026-12-09T06:38:14Z",
+        "pushed_at": "2026-12-09T22:23:58Z",
         "created_at": "2024-01-31T18:15:38Z"
       },
       {
@@ -43384,7 +43414,7 @@
         "stars": 48,
         "forks": 9,
         "language": "Python",
-        "pushed_at": "2026-12-09T09:53:58Z",
+        "pushed_at": "2026-12-09T23:27:40Z",
         "created_at": "2026-04-02T02:24:10Z"
       },
       {
@@ -43491,10 +43521,10 @@
         "name": "migration-planner",
         "description": "The Migration Planner is a desktop application designed to help deployment partners and IT administrators assess a Microsoft tenant before migration. ",
         "url": "https://github.com/google/migration-planner",
-        "stars": 33,
+        "stars": 34,
         "forks": 31,
         "language": "Python",
-        "pushed_at": "2026-12-09T09:49:30Z",
+        "pushed_at": "2026-12-09T21:31:41Z",
         "created_at": "2026-02-03T11:04:18Z"
       },
       {
@@ -43522,9 +43552,9 @@
         "description": "sandboxing and containment tool used in ChromeOS and Android",
         "url": "https://github.com/google/minijail",
         "stars": 402,
-        "forks": 47,
+        "forks": 48,
         "language": "C",
-        "pushed_at": "2026-12-08T21:51:55Z",
+        "pushed_at": "2026-12-09T19:31:57Z",
         "created_at": "2019-06-18T19:54:52Z"
       },
       {
@@ -43702,7 +43732,7 @@
         "description": "ML Collections is a library of Python Collections designed for ML use cases.",
         "url": "https://github.com/google/ml_collections",
         "stars": 1035,
-        "forks": 57,
+        "forks": 58,
         "language": "Python",
         "pushed_at": "2026-12-01T16:23:37Z",
         "created_at": "2020-08-20T04:52:28Z"
@@ -43721,10 +43751,10 @@
         "name": "mobly",
         "description": "E2E test framework for tests with complex environment requirements.",
         "url": "https://github.com/google/mobly",
-        "stars": 765,
-        "forks": 232,
+        "stars": 764,
+        "forks": 231,
         "language": "Python",
-        "pushed_at": "2026-12-09T08:49:57Z",
+        "pushed_at": "2026-12-09T23:29:16Z",
         "created_at": "2016-11-07T17:45:31Z"
       },
       {
@@ -43762,7 +43792,7 @@
         "description": "Snippets to allow Mobly tests to control Android devices by exposing a simplified Android API.",
         "url": "https://github.com/google/mobly-bundled-snippets",
         "stars": 59,
-        "forks": 70,
+        "forks": 69,
         "language": "Java",
         "pushed_at": "2026-11-03T03:52:52Z",
         "created_at": "2017-01-21T00:14:06Z"
@@ -43831,8 +43861,8 @@
         "name": "model-viewer",
         "description": "Easily display interactive 3D models on the web and in AR! ",
         "url": "https://github.com/google/model-viewer",
-        "stars": 8384,
-        "forks": 971,
+        "stars": 8385,
+        "forks": 970,
         "language": "TypeScript",
         "pushed_at": "2026-12-01T18:48:26Z",
         "created_at": "2018-10-18T16:05:16Z"
@@ -44032,7 +44062,7 @@
         "description": "Mozc - a Japanese Input Method Editor designed for multi-platform",
         "url": "https://github.com/google/mozc",
         "stars": 3050,
-        "forks": 605,
+        "forks": 606,
         "language": "C++",
         "pushed_at": "2026-12-07T17:41:19Z",
         "created_at": "2015-04-22T07:50:05Z"
@@ -44296,26 +44326,6 @@
         "language": "TypeScript",
         "pushed_at": "2021-06-24T18:57:55Z",
         "created_at": "2020-03-26T16:40:54Z"
-      },
-      {
-        "name": "mystyle",
-        "description": "（无简介）",
-        "url": "https://github.com/google/mystyle",
-        "stars": 129,
-        "forks": 18,
-        "language": "Python",
-        "pushed_at": "2022-09-13T18:42:00Z",
-        "created_at": "2022-09-12T22:08:29Z"
-      },
-      {
-        "name": "myvibe",
-        "description": "（无简介）",
-        "url": "https://github.com/google/myvibe",
-        "stars": 16,
-        "forks": 3,
-        "language": "未指定",
-        "pushed_at": "2025-11-12T17:38:49Z",
-        "created_at": "2025-11-12T17:29:47Z"
       }
     ]
   }
